@@ -1,0 +1,66 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "projected",
+  "modality": "audio_speech",
+  "math_signature": "V_audio subset R^d / O(d) (cross-family Whisper-L8, WavLM-L8, Qwen3-TTS-Tok-L8, Talker 0.6B/1.7B)",
+  "invariants": [
+    "FIT-only centering",
+    "||Q^T Q - I||_F <= 5.53e-14",
+    "MM-GPA permutation order invariance <= 1.52e-14"
+  ],
+  "kill_condition": "KILL unseen-carrier speech alignment if ambient rigid r_F < +0.25 (Holm p >= 0.05); flag physical F0=0 seams explicitly.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "proj_audio_stage0_3family_rigid_od",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Zero-skew rigid O(d) prosody alignment across Whisper-L8, WavLM-L8, Qwen-Tok-L8 on unseen zohzoh (+0.3312/+0.3119/+0.2852, all p_Holm=0.0042) & 3-family MM-GPA +0.7248 (100% contour LOO, max orth err 5.52e-14)",
+      "hf_repo_id": "Atlas3D/platos-flashlight-speech-stage0-keys",
+      "hf_url": "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys",
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Stage0-v4",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Stage 0 v4 + HF derived keys (0 B stock weights)."
+    },
+    {
+      "artifact_id": "proj_audio_talker_06b_17b_rigid_od",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Qwen3-TTS 0.6B <-> 1.7B talker residual rigid O(d) Stiefel OOD +0.8884 / +0.9238 (RSA +0.9748, Delta_skew +0.0009/+0.0089)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Part2-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Part 2 v2."
+    },
+    {
+      "artifact_id": "proj_audio_shfsh_f0_zero_singularity",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Voiceless F0=0 fricative boundary (shfsh, n=24): WavLM-L8 <-> Qwen-Tok-L8 drops to +0.2105 (p_Holm=0.1722) — true physical excitation singularity",
+      "hf_repo_id": "Atlas3D/platos-flashlight-speech-stage0-keys",
+      "hf_url": "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys",
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Stage0-v4",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Stage 0 v4 shfsh slice."
+    },
+    {
+      "artifact_id": "proj_audio_local_multilingual_speech_models",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Cross-family rigid O(d) prosody projections on local speech encoders/codecs across non-English or disordered speech",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External researchers run FIT-only Stage-0 protocol on local audio encoders and report both basins and F0=0/aperiodic seams."
+    }
+  ]
+}

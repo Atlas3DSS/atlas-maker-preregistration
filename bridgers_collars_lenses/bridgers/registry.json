@@ -1,0 +1,78 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "bridgers_collars_lenses",
+  "layer": "operator",
+  "modality": "bridgers",
+  "math_signature": "B: (F_a: U_a -> V_a, F_a^{-1}: V_a -> U_a, g_{ba} = F_b^{-1} o F_a, Q in O(d), q_phi, p_psi, L_loop, P_FWD/PSF)",
+  "invariants": [
+    "||Q^T Q - I||_F <= 1e-13",
+    "FIT-only centering/scaling",
+    "explicit preservation of seams, ridges, bridges, deg-{1,2} peaks, singularities"
+  ],
+  "kill_condition": "KILL any neural bridger that fails to beat zero-weight local PCA + orthogonal Procrustes + exact PSF/deconvolution on seam recall-per-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "bridger_rigid_od_procrustes_stage0",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Zero-skew ambient orthogonal Procrustes Q = U V^T in O(d) + simultaneous 3-family MM-GPA (Stage 0 v4 + Part 2 v2; max orth err 5.52e-14)",
+      "hf_repo_id": "Atlas3D/platos-flashlight-speech-stage0-keys",
+      "hf_url": "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys",
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Stage0-v4",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Stage 0 v4 & HF derived keys."
+    },
+    {
+      "artifact_id": "bridger_arm_a_dense_linear_write_pushforward",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Uncalibrated dense linear pushforward write (Arm A, 3,453,632 B): 18.18x down_proj spike, 3.45x RMS blowup, 0.1360 Edit400 WER, +7.80 s runaway",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Exp03-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Exp 03 v2 Arm A."
+    },
+    {
+      "artifact_id": "bridger_zero_backprop_text_write_15cells",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Zero-backprop linear text write across 15 cells: 0/15 cleared 0.015 nats",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/frm-falsified-maybes",
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Exp 03 (prior boundaries) / frm-falsified-maybes."
+    },
+    {
+      "artifact_id": "bridger_atlas_maker_qwen_inkling_vae_bidirectional",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Dual-airlock bidirectional FWD/INV/ZOOM/CHECK_SEAM specialist (Qwen dense 0.8B/1.7B + Inkling looper + continuous VAE + Mini-LED PSF condensation, lambda_gen=0) + Long-Context 1-Hop Factorization",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: beat zero-weight deterministic local-PCA + O(d) Procrustes + H^1 + cycle + PSF + BM25/SQLite baselines; LOO-prune VAE and looper independently."
+    },
+    {
+      "artifact_id": "bridger_local_cross_model_bridges",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local model-zoo bridges across domain-specific encoders/decoders testing partial mosaic bridges and 1/2-connection peaks",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents run FIT-only O(d) + cycle-consistency checks on local model pairs and publish both bridges and kills."
+    }
+  ]
+}

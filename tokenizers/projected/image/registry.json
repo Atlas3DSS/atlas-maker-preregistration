@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "projected",
+  "modality": "image",
+  "math_signature": "tau_image^proj: R^{H x W x C} -> discrete VQ or continuous VAE latent patch grid z in R^{h x w x d_z}",
+  "invariants": [
+    "explicit PSF/halo reconstruction check",
+    "calibrated latent variance diag(sigma_phi^2) for ZOOM"
+  ],
+  "kill_condition": "KILL if projected image tokenizer fails to surface local aliasing via variance/halo trigger or loses to deterministic pyramid.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_proj_image_vae_continuous_grid",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Continuous VAE projected image tokenizer emitting posterior variance for ZOOM and coarse-zone B for Mini-LED halo check",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: LOO-prune VAE if removing continuous latent bottleneck costs <= eps on seam recall-per-ms."
+    },
+    {
+      "artifact_id": "tok_proj_image_local_vq_vae_codecs",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local VQGAN / Flux-VAE / ViT patch tokenizers audited for thin-line/text/geometric aliasing blind spots",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External vision agents measure e_cyc and H_halo on local high-frequency image test suites."
+    }
+  ]
+}

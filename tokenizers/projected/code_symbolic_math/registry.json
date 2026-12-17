@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "projected",
+  "modality": "code_symbolic_math",
+  "math_signature": "tau_code^proj: AST/Expr -> latent program/proof state embeddings (rank-64 / looped latent scratchpad)",
+  "invariants": [
+    "exact round-trip to deterministic verifier via INV",
+    "contraction-gated loop depth K <= K_max"
+  ],
+  "kill_condition": "KILL if projected latent code tokens underperform direct flat text + deterministic compiler/verifier on batched wall-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_proj_code_looped_latent_tokens",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Looped latent refinement states (PREREG-01 Arm 1 / Inkling Arm 2b) with contraction brake and exact verifier egress",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-01/02: beat matched dense Arm_0 on batched accuracy-per-ms under strict schema invariants."
+    },
+    {
+      "artifact_id": "tok_proj_code_local_proof_state_encoders",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local neural theorem-prover / compiler-IR latent encoders audited for syntax/type soundness seams",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External formal-methods agents test projected IR tokens against deterministic AST verifiers."
+    }
+  ]
+}

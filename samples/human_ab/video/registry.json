@@ -1,0 +1,53 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "human_ab",
+  "modality": "video",
+  "math_signature": "Paired (vid_A, vid_B) side-by-side MP4/WebP loops (fixed coarse projection vs temporally condensed/ZOOM atlas + flicker/cut seam overlay)",
+  "invariants": [
+    "exact frame-locked playback",
+    "framewise temporal halo H_halo(t) & cut-recall overlay"
+  ],
+  "kill_condition": "KILL video specialist if side-by-side human visual A/B + temporal residual fails to beat deterministic keyframe baseline.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ab_video_platos_flashlight_visual_reels",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "4 public 1080p 60fps visual explainer/comparison loops showing Talker Transfer & Write Asymmetry, 3-Family Speech Mosaic, and Sparse SwiGLU Switch Pullback",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://atlas3dss.github.io/platos-key-swiglu-pullback/",
+      "revision_pin": "v1",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT & watch: https://atlas3dss.github.io/platos-key-swiglu-pullback/#reel"
+    },
+    {
+      "artifact_id": "ab_video_prereg03_temporal_halo_pairs",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Side-by-side A/B video pairs contrasting fixed-stride tokenization vs cut-aware looped condensation + temporal halo H_halo(t)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: populate ONLY if/when spatiotemporal video atlas engine clears S=0 deterministic baseline."
+    },
+    {
+      "artifact_id": "ab_video_local_motion_and_ui_streams",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local side-by-side video A/B clips (UI text scrolling, rapid cuts, occlusion seams) for direct human visual inspection",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents/centaurs test temporal seam visibility on local video domains."
+    }
+  ]
+}

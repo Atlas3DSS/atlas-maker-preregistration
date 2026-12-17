@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "projected",
+  "modality": "multimodal_joint",
+  "math_signature": "V_joint = bigsqcup_k V_k / ~ (projected cross-modal mosaic with explicit seam, ridge, bridge, and singularity strata)",
+  "invariants": [
+    "no unverified global smooth projection",
+    "every cross-modal bridge carries O(d)/cycle/H^1 receipt"
+  ],
+  "kill_condition": "KILL any joint projection that hides cross-modal contradictions (H^1 curl or halo) or loses to isolated per-modality projections.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "proj_multimodal_dual_airlock_atlas_mosaic",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Stratified projected mosaic compiled by Atlas-Maker specialist (lambda_gen=0) connecting heterogeneous modality basins through explicit bridges and seams",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: beat zero-weight deterministic multi-chart baseline on cross-modal seam recall-per-ms."
+    },
+    {
+      "artifact_id": "proj_multimodal_local_omnimodal_evals",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local paired omnimodal model zoos evaluated for partial mosaic connectivity (basins + 1/2-connection peaks + singularities)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents/centaurs test which modality pairs bridge cleanly vs fracture at seams."
+    }
+  ]
+}

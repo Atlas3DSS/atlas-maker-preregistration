@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "flat",
+  "modality": "audio_speech",
+  "math_signature": "U_a subset R^{T x F} (24 kHz waveform, 12.5 Hz frame grid, F0/pYIN, order-28 LPC excitation)",
+  "invariants": [
+    "exact 12.5 Hz (24000/1920) frame alignment",
+    "constant-carrier lexical variance = 0.00e+00",
+    "explicit F0=0 voiceless seam labeling"
+  ],
+  "kill_condition": "KILL any neural acoustic map that fails to preserve F0=0 voiceless excitation or underperforms order-28 Burg LPC on whisper voicing.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "flat_audio_eenah_constant_carrier_144",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "144-clip constant-carrier reiterant speech chart (eenah/baba/mama/googoo FIT; unseen zohzoh OOD; voiceless shfsh F0=0 seam); Var(Qwen3.5-4B) = 0.00e+00",
+      "hf_repo_id": "Atlas3D/platos-flashlight-speech-stage0-keys",
+      "hf_url": "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys",
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Stage0-v4",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: git clone platos-key-swiglu-pullback && python3 -B scripts/verify_repo.py"
+    },
+    {
+      "artifact_id": "flat_audio_local_accent_language_prosody",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local tonal, click, ejective, creaky/breathy/whispered-register, and low-resource constant-carrier audio charts",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External linguists/agents test unseen language prosody charts under FIT-only centering and F0=0 seam checks."
+    }
+  ]
+}

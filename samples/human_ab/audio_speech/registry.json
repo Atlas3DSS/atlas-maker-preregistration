@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "human_ab",
+  "modality": "audio_speech",
+  "math_signature": "Paired (wav_A, wav_B) loudness-matched (-18.4 to -18.0 LUFS, <= -3.0 dBTP) 24 kHz audio + live 12.5 Hz trait meters for direct human A/B hearing",
+  "invariants": [
+    "loudness-matched previews + raw 24 kHz WAVs",
+    "exact WER, RMS ratio, duration delta, pYIN voicing per pair"
+  ],
+  "kill_condition": "KILL audio intervention if direct human A/B + deterministic WER/RMS/voicing metrics fail pre-registered thresholds.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ab_audio_platos_flashlight_showcase",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Public interactive A/B audio pairs: Unedited baseline (0.0074 WER) vs Arm A dense blowup (3.45x RMS, +7.80 s, 0.1360 Edit400 WER) vs Arm C 61.4 KB (0.973x RMS, 0.0089 Edit400 WER, honest 87.5% voiced Whispering miss) vs 1980s order-28 LPC Whisper Collar (0.0% voicing, 0.0000 WER) vs Reverse Tokenizer-12Hz",
+      "hf_repo_id": "Atlas3D/platos-flashlight-speech-stage0-keys",
+      "hf_url": "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys",
+      "code_repo_url": "https://atlas3dss.github.io/platos-key-swiglu-pullback/",
+      "revision_pin": "Exp03-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT & listen: https://atlas3dss.github.io/platos-key-swiglu-pullback/ + scripts/verify_repo.py"
+    },
+    {
+      "artifact_id": "ab_audio_local_speaker_and_register_pairs",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local human A/B listening pairs across regional accents, singing, whispered registers, and noisy acoustic environments",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External audio researchers publish loudness-matched A/B pairs with pYIN/WER/log_mel_corr receipts."
+    }
+  ]
+}

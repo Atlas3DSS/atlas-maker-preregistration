@@ -1,0 +1,67 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "bridgers_collars_lenses",
+  "layer": "operator",
+  "modality": "collars",
+  "math_signature": "C: (s_i(0)=0 tanh(s_i) sleeve, RMS collar gamma_max, bitmask m_{b,i} in {0,1,X}, MingKwai [tau_off(t), tau_on(t)], Pi_in/Pi_out Airlocks, VL/n-gram, LPC)",
+  "invariants": [
+    "0.0 drift when m_{b,i}=0",
+    "bit-exact bystander invariance in mixed concurrent batches",
+    "max_l ||h_l^joint|| / ||h_l^base|| <= gamma_max",
+    "monotonic commit-or-keep"
+  ],
+  "kill_condition": "KILL any collar that breaks bystander bit-exactness, permits additive RMS blowup, or loses to static threshold / always-OFF / always-ON on batched accuracy-per-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "collar_lpc28_deterministic_whisper",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Deterministic 1980s order-28 Burg LPC Whisper Collar: 0.0% pYIN voicing, F0=0.0 Hz, WER=0.0000 (outperforms neural talker LM prior at F0=0 seam)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Exp03-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Exp 03 v2."
+    },
+    {
+      "artifact_id": "collar_braincell_soft_halting_always_3cycles",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Soft-blended halting executing all cycles unconditionally (for d in range(cycles) in braincell_v2_vllm/model.py:798-818): 0 FLOPs saved + 704 KiB GDN state page",
+      "hf_repo_id": "mkurman/braincell-v2-2.4b-zorai",
+      "hf_url": "https://huggingface.co/mkurman/braincell-v2-2.4b-zorai",
+      "code_repo_url": null,
+      "revision_pin": "8fdbcdc890e505cdb2fe8eb3c21048cfffa1b94f",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "Code audit of mkurman/braincell-v2-2.4b-zorai (sha 8fdbcdc8) + Oct 2026 halting-head straggler analysis."
+    },
+    {
+      "artifact_id": "collar_reversible_01x_host_clutch_and_mingkwai_hysteresis",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Reversible 0/1/X frozen-host clutch + contraction brake + per-stream concurrent feature bitmasking + rolling telescoping MingKwai hysteresis + Atomic Trainer-Element Interface (joint RMS collar + LOO pruning ratchet)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-02: 0.0 bystander drift + beat always-OFF, always-ON, static hysteresis, LoRA, VL+n-gram alone, and zero-weight scalar gates on batched accuracy-per-ms."
+    },
+    {
+      "artifact_id": "collar_local_safety_and_norm_guards",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local domain hard-key collars (deterministic physical/regulatory/schema invariants wrapped around local frozen hosts)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External engineers test S=0 deterministic hard-key collars + bystander bit-exactness on local production hosts."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "projected",
+  "modality": "audio_speech",
+  "math_signature": "tau_audio^proj: PCM(24 kHz) -> discrete 12.5 Hz RVQ acoustic codec codes (Qwen3-TTS-Tokenizer-12Hz)",
+  "invariants": [
+    "exact 12.5 Hz frame rate",
+    "causal codec split test (lm_loaded=false)",
+    "voicing & WER preservation check"
+  ],
+  "kill_condition": "KILL if codec-only encode->decode destroys physical F0=0 voicing or drops log_mel_corr below pre-registered floor.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_proj_audio_qwen3_tts_12hz_reverse_split",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Qwen3-TTS-Tokenizer-12Hz (lm_loaded=false): order-28 LPC whisper encode->decode preserves 0.0%->0.0% voicing, WER=0.0000, log_mel_corr=0.9625 (eenah whisper 0.9923), isolating whisper failure to talker LM prior",
+      "hf_repo_id": "Qwen/Qwen3-TTS-Tokenizer-12Hz",
+      "hf_url": "https://huggingface.co/Qwen/Qwen3-TTS-Tokenizer-12Hz",
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Exp03-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Exp 03 v2 Reverse Tokenizer-12Hz split."
+    },
+    {
+      "artifact_id": "tok_proj_audio_local_neural_codecs",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local neural audio codecs (EnCodec, Mimi, DAC, custom RVQ) tested with F0=0 LPC whisper and eenah/zohzoh probes",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External audio researchers run Reverse-Codec causal split on local neural audio tokenizers."
+    }
+  ]
+}

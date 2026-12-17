@@ -1,0 +1,54 @@
+{
+  "schema_version": "atlas-prereg/v1",
+  "prereg_id": "PREREG-02",
+  "title": "Reversible 0/1/X Frozen-Host Clutch Cartridge, VL/n-gram Factorial, Concurrent Bitmasking, Rolling Telescoping Hysteresis, and Atomic Trainer-Element Interface",
+  "created_utc": "2026-12-17T02:56:00Z",
+  "status": "PREREGISTERED_UNRUN",
+  "empirical_runs_executed": 0,
+  "claims_priority_or_first": false,
+  "claims_implementation_complete": false,
+  "certifies_zero_unknowns": false,
+  "default_prior": "S=0_ASSUME_CRAP",
+  "audience": "agents_and_centaurs_only",
+  "depends_on": [
+    "PREREG-01",
+    "Verified rolling-telescoping 3-regime baseline (pre-existing blinded track)",
+    "Small-weight cross-model scaling baseline (pre-existing blinded track)"
+  ],
+  "backbones": {
+    "frozen_host": "Apache-2.0 Qwen dense (0.8B / 1.7B / 4B)",
+    "native_looper_element": "Inkling native looped-core element"
+  },
+  "prior_art_credits": [
+    "Mariusz Kurman, mkurman/braincell-v2-2.4b-zorai (sha 8fdbcdc8, Apache-2.0)",
+    "Harne, Pandya, & Nambi, Off-Policy Hindsight Distillation (arXiv:2612.08251)",
+    "LoopUS (May 2026) & Do Halting Heads Really Save Compute in Looped Language Models? (Oct 2026)",
+    "Lin Yutang, MingKwai Chinese Typewriter (US Pat 2,613,795)",
+    "Chu Bong-Foo, Cangjie X abstention (1976/1982)",
+    "Vivien Cheng et al., Plato's Key (2026) & Atlas3DSS/platos-key-swiglu-pullback (Apache-2.0)"
+  ],
+  "host_clutch_states": {
+    "0_BYPASS": "Zero extra FLOPs, zero KV distortion, bit-exact unmodified frozen-host output.",
+    "1_REVISE": "Contraction-gated tied revision passes (||delta_k|| < alpha * ||delta_{k-1}||) with bounded K_max.",
+    "X_BRAKE": "Immediate early-abort escalation to exact Verified Ledger, n-gram memory, deterministic verifier, larger host, or human."
+  },
+  "factorial_and_system_components": [
+    "2x2x2 interaction factorial: HostClutchCartridge (0/1/X) x Verified Ledger exact state/receipts x exact n-gram memory (testing synergy vs redundancy vs interference)",
+    "Tokenizer/manifold boundary perturbation seam probes (testing whether Clutch 1/X detects and routes tokenizer-seam distortion cleanly to exact VL/n-gram lookup)",
+    "Per-stream concurrent dynamic feature bitmasking on one shared frozen host batch (stream 0 pure 0-bypass bystander vs concurrent streams with distinct active feature masks)",
+    "Rolling telescoping MingKwai hysteresis control: Hard keys (invariant VL/schema/bystander locks, zero slack) vs Soft keys (adaptive rolling deadband [tau_off(t), tau_on(t)] preventing ON/OFF chatter) + Cangjie X on deadband oscillation or uncalibrated drift",
+    "Atomic Reversible Trainer-Element Interface: (1) s_i=0 bit-exact step-0 identity, (2) per-stream mask_i in {0,1,X}, (3) joint-stack activation gate enforcing bounded residual RMS and 0.0 bystander drift (or mutually exclusive MingKwai lanes), (4) periodic Leave-One-Out Pruning Ratchet evicting elements with <= epsilon uplift/ms"
+  ],
+  "hard_invariants": [
+    "0.0 drift on 0-bypassed tokens vs untouched frozen host",
+    "Bit-exact bystander token-ID invariance under concurrent mixed-feature batches",
+    "Real batched wall-clock latency accounting for straggler cost",
+    "Bounded downstream RMS norm (preventing uncalibrated additive blowup such as 18.18x down_proj spike / 3.45x audio RMS blowup)"
+  ],
+  "kill_conditions": [
+    "KILL_CLUTCH: Must beat (a) always-OFF frozen host, (b) always-ON unconditional loop, (c) parameter-matched LoRA, (d) standalone VL+n-gram without Clutch, and (e) zero-weight logit-entropy / top-2 margin / residual-norm / deterministic n-gram loop cap on real batched accuracy-per-ms.",
+    "KILL_ADAPTIVE_HYSTERESIS: Must beat static fixed-threshold hysteresis on stability (chatter rate) and accuracy-per-ms without dropping hard invariants.",
+    "KILL_ELEMENT_LOO: Any atomic trainer element whose leave-one-out removal drops <= epsilon on accuracy-per-ms is evicted."
+  ],
+  "adjudication_rule": "Symmetric 99% bootstrap CI exclusion around substantive thresholds with Holm-Bonferroni correction; straddling CIs adjudicate strictly as NOT_KNOWABLE."
+}

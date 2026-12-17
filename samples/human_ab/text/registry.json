@@ -1,0 +1,54 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "human_ab",
+  "modality": "text",
+  "math_signature": "Paired (x_A, x_B) readable text outputs with exact deterministic diff (length-cut rate, schema validity, 1-hop vs multi-hop exact match)",
+  "invariants": [
+    "direct human-readable side-by-side A/B",
+    "exact deterministic pass/fail badge per sample",
+    "zero cherry-picking without denominator"
+  ],
+  "kill_condition": "KILL claimed text improvement if blind human/deterministic A/B fails pre-registered exact-match and length-cut bounds.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ab_text_direct_none_vs_high16k_cuts",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Public A/B contrast on BrainCell v2 cut items: reasoning_effort='none' (215.5 tok, 17/30 recovered) vs high 12K cap (0/30 recovered, self-doubt cut loop)",
+      "hf_repo_id": "mkurman/braincell-v2-2.4b-zorai",
+      "hf_url": "https://huggingface.co/mkurman/braincell-v2-2.4b-zorai",
+      "code_repo_url": null,
+      "revision_pin": "8fdbcdc890e505cdb2fe8eb3c21048cfffa1b94f",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "Public eval artifacts: mkurman/braincell-v2-2.4b-zorai (sha 8fdbcdc8)."
+    },
+    {
+      "artifact_id": "ab_text_prereg01_03_live_pairs",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Paired A/B transcripts comparing frozen Qwen base vs Clutch 0/1/X vs Atlas-factored 1-hop long-context readouts",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "Populate ONLY after PREREG-01..03 execute and clear independent audit."
+    },
+    {
+      "artifact_id": "ab_text_local_domain_readability",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Domain-local A/B text pairs (clinical/legal/non-English) audited by local domain experts for subtle contradiction seams",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External centaurs supply local text pairs with ground-truth contradiction labels."
+    }
+  ]
+}

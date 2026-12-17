@@ -1,0 +1,66 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "projected",
+  "modality": "text",
+  "math_signature": "V_text subset R^{d_proj} / O(d) (frozen LLM hidden-state manifolds and cross-model Stiefel spaces)",
+  "invariants": [
+    "FIT-only centering & Frobenius scaling",
+    "max orth error <= 1e-13",
+    "explicit skew tax Delta_skew = r_Ridge - r_Stiefel"
+  ],
+  "kill_condition": "KILL global text manifold claims when OOD language-family RSA Holm p >= 0.05 or rigid O(d) fails pre-registered floor.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "proj_text_global_manifolds_m1_to_m6",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Global text manifolds M1 (phylogeny), M2, M4 (WALS), M5/M6 (Dual-H3) across 6 banks (26,796 langs, 97 OOD families) + M3_PANPHON_PROSODY_4D full-space RSA near-miss (p_holm=0.0519 > 0.05, n=12 OOD families)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/lorentz-phonology-falsification",
+      "revision_pin": "Part1-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Part 1 v2 & lorentz-phonology-falsification."
+    },
+    {
+      "artifact_id": "proj_text_1hop_text_to_tts",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Direct 1-hop rigid projection Qwen3.5-4B -> Qwen3-TTS 0.6B/1.7B: Stiefel OOD +0.1225 / +0.1407 (BOTH_NULL, Delta_skew <= +0.0057)",
+      "hf_repo_id": "Qwen/Qwen3.5-4B",
+      "hf_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Part2-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Part 2 v2."
+    },
+    {
+      "artifact_id": "proj_text_local_compact_qwen_inkling_vae",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Local narrow-chart projected space via compact Qwen dense (0.8B/1.7B) + Inkling looper + VAE (no global manifold claim)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: local chart-overlap cycle/H^1 consistency must beat zero-weight local PCA + O(d) Procrustes."
+    },
+    {
+      "artifact_id": "proj_text_local_domain_embeddings",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Domain-local text latent projections (narrow legal/scientific/non-English sub-manifolds) audited for ridges and singularities",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents test FIT-only O(d) alignment on narrow local domains vs falsified global manifolds."
+    }
+  ]
+}

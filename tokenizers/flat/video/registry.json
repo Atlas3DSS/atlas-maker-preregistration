@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "flat",
+  "modality": "video",
+  "math_signature": "tau_video^flat: R^{T x H x W x C} -> deterministic keyframe + temporal residual/motion-block tiles",
+  "invariants": [
+    "exact frame-index alignment",
+    "zero silent frame drop",
+    "explicit scene-cut boundary tokens"
+  ],
+  "kill_condition": "KILL if uniform fixed-stride frame sampling matches adaptive cut-aware flat video tokenization on seam recall-per-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_flat_video_keyframe_residual_tiles",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Deterministic scene-cut + motion-residual flat video tokenizer feeding Atlas-Maker Ingress Airlock",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: beat uniform frame-stride baseline on temporal seam recall per batched wall-ms."
+    },
+    {
+      "artifact_id": "tok_flat_video_local_high_fps_streams",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local variable-FPS or high-speed scientific/UI video streams requiring lossless cut-boundary tokenization",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents test keyframe-residual tokenization under deterministic replay."
+    }
+  ]
+}

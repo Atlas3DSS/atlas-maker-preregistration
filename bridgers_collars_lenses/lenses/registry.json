@@ -1,0 +1,78 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "bridgers_collars_lenses",
+  "layer": "operator",
+  "modality": "lenses",
+  "math_signature": "L: (DualWeight_SwiGLU (R^T w_g, R^T w_u), HodgeRank H^1 f = f_grad + f_curl + f_harm, e_cyc, e_tri, H_halo, Early-Abort p_X(t))",
+  "invariants": [
+    "0 B donor weights at inference (read-side pullback)",
+    "orthogonal Hodge decomposition <f_grad, f_curl>_W = 0",
+    "symmetric 99% cluster-bootstrap CI + Holm"
+  ],
+  "kill_condition": "KILL learned lenses when byte-matched linear probes (read-side) or zero-weight entropy/margin/H^1/cycle oracles (abort/seam) tie or beat them.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "lens_dual_weight_swiglu_pullback_exp01",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Read-side Dual-Weight SwiGLU pullback (8,200 B/neuron, 0 B donor): +0.9159 median r vs +0.6007 linear on 17/17 sparse speech switches (Holm p=4.58e-5; Whispering L26#1854 +0.9200 vs +0.0843)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Exp01-v5",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Exp 01 v5."
+    },
+    {
+      "artifact_id": "lens_dense_l27_and_text_nonlinear_pullback",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Nonlinear SwiGLU pullback on dense L27 speech (+0.0087 over linear) and dense text (+0.0220 over linear): collapses to plain linear ridge",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Exp01-v5 / Exp02-V5",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Exp 01 v5 & Exp 02 V5."
+    },
+    {
+      "artifact_id": "lens_arm_c_61kb_write_gate_whispering_miss",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Write-side sparse gated Arm C (61,448 B): cut Edit400 WER 15.4x to 0.0089 and restored 0.973x RMS, but missed pre-registered 4/5 direction gate at 3/5 (Whispering stayed 87.5% pYIN voiced)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Exp03-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Exp 03 v2."
+    },
+    {
+      "artifact_id": "lens_anti_hindsight_early_abort_x_and_h1_halo_oracles",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Mirror-twin Early-Abort X logit p_X(t) = sigma(w_X^T V^T h_t + b_X) + Egress deterministic HodgeRank H^1 curl, e_cyc, e_tri, and Mini-LED halo H_halo lenses",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-01 Arm 3 & PREREG-03: p_X(t) must beat zero-weight entropy/margin/repeat scalar gate at matched escalation rate."
+    },
+    {
+      "artifact_id": "lens_local_sparse_switch_and_seam_discovery",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local SwiGLU sparse switch discovery and H^1 seam audits across non-speech / vision / code / domain models",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents test whether sparse multiplicative switches transfer via dual-weight pullback in local model families."
+    }
+  ]
+}

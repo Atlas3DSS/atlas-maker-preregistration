@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "hardcore_linguistics",
+  "modality": "morphology_typology",
+  "math_signature": "Language-family-stratified OOD typological matrices (phylogeny, WALS, PanPhon articulatory features, morphological complexity) explicitly testing global vs local manifold claims",
+  "invariants": [
+    "strict genetic language-family OOD holdout (zero same-family leakage)",
+    "Holm-Bonferroni & cluster-bootstrap by family",
+    "explicit reporting of ALL falsified global manifolds"
+  ],
+  "kill_condition": "KILL global typological manifold claims whenever held-out genetic language families fail full-space RSA Holm p < 0.05 or capacity-dilution controls.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ling_typology_global_text_manifolds_falsified",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Global text manifolds across 6 banks (26,796 languages, 97 OOD families): M1 (phylogeny), M2, M4 (WALS), M5/M6 (Dual-H3) all FALSIFIED; M3_PANPHON_PROSODY_4D missed full-space RSA Holm gate (p_holm=0.0519 > 0.05 on n=12 OOD families); Lorentz phonology capacity-dilution falsified",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/lorentz-phonology-falsification",
+      "revision_pin": "Part1-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Part 1 v2 & Atlas3DSS/lorentz-phonology-falsification."
+    },
+    {
+      "artifact_id": "ling_typology_local_stratified_subfamilies",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Specialist typological samples needed from linguists: polysynthetic/agglutinative/ergative-absolutive paradigms, areal Sprachbund vs genealogical family splits, and narrow single-family local charts (testing local basins vs failed global manifolds)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External typologists evaluate narrow local charts + HodgeRank H^1 curl across areal/genealogical boundary seams."
+    }
+  ]
+}

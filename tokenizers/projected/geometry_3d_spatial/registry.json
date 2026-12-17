@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "projected",
+  "modality": "geometry_3d_spatial",
+  "math_signature": "tau_geom3d^proj: Mesh/PointCloud -> latent chart tokens / triplane / neural implicit patch codes",
+  "invariants": [
+    "SE(3) equivariance/invariance check",
+    "explicit seam/genus preservation under INV"
+  ],
+  "kill_condition": "KILL if latent 3D tokenization merges distinct topological components or erases non-manifold seams.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_proj_geom3d_chart_vae_tokens",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Continuous multi-chart VAE 3D tokens paired with deterministic half-edge Egress seam verifier",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: must preserve seam incidence and beat zero-weight local PCA + Procrustes baseline."
+    },
+    {
+      "artifact_id": "tok_proj_geom3d_local_3d_tokenizers",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local mesh/point-cloud/SDF tokenizers audited for thin-wall, hole, and high-genus topological collapse",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External 3D researchers measure e_cyc and genus-preservation error on local CAD/mesh benchmarks."
+    }
+  ]
+}

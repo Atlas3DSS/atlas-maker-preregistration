@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "projected",
+  "modality": "text",
+  "math_signature": "tau_text^proj: V_BPE* -> latent/chunked discrete or continuous codes (rank-64 readout / VAE latent tokens)",
+  "invariants": [
+    "bounded round-trip semantic/exact-anchor fidelity",
+    "explicit cycle error e_cyc"
+  ],
+  "kill_condition": "KILL if projected text compression loses exact anchors vs flat BPE + exact Verified Ledger / n-gram memory.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_proj_text_rank64_vae_chunks",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Compact continuous VAE + rank-64 projected chart codes for long-context 1-hop text compression (paired with flat VL anchors)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-01/03: beat flat BPE + deterministic BM25/SQLite baseline on batched accuracy-per-ms."
+    },
+    {
+      "artifact_id": "tok_proj_text_local_long_doc_compressors",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local long-document latent compressors tested for exact-fact hallucination seams via Egress Airlock",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents audit projected text tokenizers for silent fact-drop seams."
+    }
+  ]
+}

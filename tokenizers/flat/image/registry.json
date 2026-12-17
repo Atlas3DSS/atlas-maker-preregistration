@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "flat",
+  "modality": "image",
+  "math_signature": "tau_image^flat: R^{H x W x C} -> exact pixel/patch/quadtree/wavelet tiles with coordinate headers",
+  "invariants": [
+    "lossless or bounded-L_inf tile reconstruction",
+    "explicit spatial coordinate preservation",
+    "non-grid-aligned zoom support"
+  ],
+  "kill_condition": "KILL if fixed square-patch grid introduces unflagged Euclidean aliasing missed by adaptive flat tiling.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_flat_image_adaptive_zoom_tiles",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Deterministic quadtree / shutter-grid flat image tokenizer supporting ZOOM sub-chart extraction without fixed-grid blind spots",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: verify reduced aliasing/halo vs fixed coarse patches at matched token budget."
+    },
+    {
+      "artifact_id": "tok_flat_image_local_non_euclidean_patterns",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local radial, recursive, rotated, or multi-scale 2D images probing fixed square-patch tokenizer blind spots",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents benchmark adaptive flat tiling vs fixed ViT patch grids."
+    }
+  ]
+}

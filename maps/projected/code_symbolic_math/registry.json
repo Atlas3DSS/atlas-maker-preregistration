@@ -1,0 +1,54 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "projected",
+  "modality": "code_symbolic_math",
+  "math_signature": "V_code subset R^{d_proj} (small-dense Qwen + Inkling projected reasoning/routing states behind reversible 0/1/X clutch)",
+  "invariants": [
+    "s_i(0)=0 exact identity",
+    "0.0 bystander drift",
+    "monotonic non-regression on direct code/schema execution"
+  ],
+  "kill_condition": "KILL if pure dense Arm_0 + deterministic parser/ledger ties bolted projected refinement on accuracy-per-batched-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "proj_code_braincell_v2_high16k_collapse",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Unconstrained <think> distillation on 2.4B BrainCell v2: HumanEval+ -20.13 pp (57/164 length cuts), MBPP+ -14.24 pp (67/302 cuts), GPQA 138/198 cuts at 4096",
+      "hf_repo_id": "mkurman/braincell-v2-2.4b-zorai",
+      "hf_url": "https://huggingface.co/mkurman/braincell-v2-2.4b-zorai",
+      "code_repo_url": null,
+      "revision_pin": "8fdbcdc890e505cdb2fe8eb3c21048cfffa1b94f",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "Public eval JSONs: mkurman/braincell-v2-2.4b-zorai official_evals_effort_12_summaries.json (sha 8fdbcdc8)."
+    },
+    {
+      "artifact_id": "proj_code_qwen_inkling_rank64_parliamentarian",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Small-dense Apache-2.0 Qwen (0.8B/1.7B/4B) + zero-init tanh rank-64 / Inkling looper behind monotonic MOPHD ratchet",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-01: beat matched-data dense Arm_0 on real batched accuracy-per-ms with zero regression on direct invariants."
+    },
+    {
+      "artifact_id": "proj_code_local_verifier_domains",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local formal-verification, compiler, or symbolic algebra latent spaces tested for early-abort X signal before budget blowup",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents compare learned rank-64 X head vs zero-weight entropy/margin/repeat scalar gates."
+    }
+  ]
+}

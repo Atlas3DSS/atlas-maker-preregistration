@@ -1,0 +1,84 @@
+{
+  "schema_version": "atlas-prereg/v1",
+  "prereg_id": "PREREG-01",
+  "title": "Small-Dense Qwen + Inkling Parliamentarian Uplift and Mirror-Twin Early-Abort X Head",
+  "created_utc": "2026-12-17T02:56:00Z",
+  "status": "PREREGISTERED_UNRUN",
+  "empirical_runs_executed": 0,
+  "claims_priority_or_first": false,
+  "claims_implementation_complete": false,
+  "certifies_zero_unknowns": false,
+  "default_prior": "S=0_ASSUME_CRAP",
+  "audience": "agents_and_centaurs_only",
+  "backbones": {
+    "primary_dense": [
+      "Qwen3.5-0.8B (Apache-2.0)",
+      "Qwen3-1.7B (Apache-2.0)",
+      "Qwen3.5-4B (Apache-2.0)"
+    ],
+    "native_looper_control": "Inkling native looped-core transformer"
+  },
+  "prior_art_credits": [
+    "Mariusz Kurman, mkurman/braincell-v2-2.4b-zorai (sha 8fdbcdc8, Apache-2.0)",
+    "Harne, Pandya, & Nambi, Off-Policy Hindsight Distillation / MOPHD (arXiv:2612.08251, Dec 2026)",
+    "LoopUS: Recasting Pretrained LLMs into Looped Latent Refinement Models (May 2026)",
+    "Do Halting Heads Really Save Compute in Looped Language Models? (Oct 2026)",
+    "Rectifying Latent Dynamics inside Looped Transformers (Nov 2026)"
+  ],
+  "public_motivating_data": {
+    "braincell_v2_humaneval_plus_drop_pp": -20.13,
+    "braincell_v2_humaneval_plus_length_cuts": "57/164",
+    "braincell_v2_mbpp_plus_drop_pp": -14.24,
+    "braincell_v2_gpqa_length_cuts_at_4096": "138/198",
+    "braincell_v2_none_vs_high_recovery_on_cut_items": "17/30 (215.5 tok) vs 0/30 (12k cap)",
+    "braincell_v2_gdn_state_page_kib": 704
+  },
+  "dropped_confounds": [
+    "Gated-DeltaNet 704 KiB state-page overhead (keep pure dense PagedAttention)",
+    "Dendritic short-conv bolted simultaneously without ablation",
+    "Always-on soft halting that executes all cycles unconditionally"
+  ],
+  "experimental_arms": [
+    {
+      "arm_id": "Arm_0",
+      "name": "Matched Dense Control + Monotonic MOPHD Ratchet",
+      "description": "Pure dense Qwen base with direct-first (none/low) routing, post-compaction resumption, strict tool schema, and monotonic commit-or-keep MOPHD updates (zero architectural bolts, s=0)."
+    },
+    {
+      "arm_id": "Arm_1",
+      "name": "Zero-Init Tanh Tied Rank-64 Correction",
+      "description": "Arm_0 + single shared dense correction block (2 tied passes) + rank-64 residual readout behind zero-init tanh gate (bit-exact identity at step 0)."
+    },
+    {
+      "arm_id": "Arm_2",
+      "name": "Tiny Routed SwiGLU Micro-Cells",
+      "description": "Arm_0 + top-2-of-4 dim=256 routed SwiGLU micro-cells tested strictly one-bolt-at-a-time against Arm_0."
+    },
+    {
+      "arm_id": "Arm_2b",
+      "name": "Native Looped Core Control",
+      "description": "Inkling native looped-core architecture trained under identical monotonic MOPHD budget to compare bolted revision depth vs native recurrence."
+    },
+    {
+      "arm_id": "Arm_3",
+      "name": "Mirror-Twin Early-Abort X Circuit-Breaker Head",
+      "description": "Same rank-64 readout trained via Anti-Hindsight Distillation strictly on divergence, verifier-failure, and repetition-loop onset to prune invalid candidates and emit early-abort escalation X at token 10-50."
+    }
+  ],
+  "mandatory_zero_weight_baselines": [
+    "Untouched frozen dense base (direct-first)",
+    "Raw token logit entropy threshold",
+    "Top-2 logit margin threshold",
+    "Deterministic n-gram repeat detector + hard thinking token cap"
+  ],
+  "hard_monotonic_invariants": [
+    "Zero regression on strict tool-schema execution accuracy vs Arm_0",
+    "Length-cut rate strictly <= Arm_0 ceiling",
+    "Real batched wall-clock latency metered under mixed-length continuous batching (accounting for batch stragglers per Oct 2026 halting-head warning)"
+  ],
+  "kill_conditions": [
+    "KILL_ARM_1_OR_2: If Arm_0 matches or exceeds Arm_1 / Arm_2 on accuracy per real batched wall-millisecond and per GiB VRAM, kill the architectural bolt and attribute uplift strictly to monotonic MOPHD + direct-first routing.",
+    "KILL_ARM_3: If the zero-weight scalar baseline (raw logit entropy + top-2 margin + deterministic n-gram/token cap) matches or exceeds Arm_3 on accuracy-per-batched-ms at matched escalation rate, kill the learned rank-64 X head and keep the free scalar gate."
+  ],
+  "adjudication_rule": "Symmetric 99% bootstrap CI exclusion around substantive threshold tau with Holm-Bonferroni correction across primary contrasts; straddling CIs adjudicate strictly as NOT_KNOWABLE."
+}

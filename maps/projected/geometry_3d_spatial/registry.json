@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "projected",
+  "modality": "geometry_3d_spatial",
+  "math_signature": "V_geom3d subset M_3D / SE(3) (projected multi-chart surface/spatial manifold with overlap transitions g_{ba})",
+  "invariants": [
+    "exact SE(3)/O(d) invariance",
+    "explicit triple-overlap e_tri & HodgeRank H^1 curl",
+    "non-manifold singularity preservation"
+  ],
+  "kill_condition": "KILL if deterministic Procrustes + HodgeRank H^1 spectral embedding matches neural projected 3D atlas.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "proj_geom3d_multi_chart_vae_atlas",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Multi-chart projected 3D atlas built via FWD/INV + VAE bottleneck with explicit seam/bridge/singularity graph G_t",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: beat deterministic local-PCA + Procrustes + exact H^1 curl baseline on seam recall-per-ms."
+    },
+    {
+      "artifact_id": "proj_geom3d_local_spatial_manifolds",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local architectural, molecular, robotics, or point-cloud projected manifolds with ground-truth non-manifold seams",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents benchmark multi-chart transitions and deg-{1,2} articulation peaks on local 3D datasets."
+    }
+  ]
+}

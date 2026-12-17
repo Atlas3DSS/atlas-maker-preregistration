@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "flat",
+  "modality": "code_symbolic_math",
+  "math_signature": "U_a subset AST x CFG x ExactRationalLedger (exact syntax tree, symbol table, deterministic verifier assertions)",
+  "invariants": [
+    "100% deterministic AST/schema parse",
+    "exact rational arithmetic (zero float drift)",
+    "0-regression on direct execution"
+  ],
+  "kill_condition": "KILL any neural code/math map that degrades exact deterministic AST/test execution vs untouched base or Arm_0.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "flat_code_ast_and_verified_ledger_charts",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Exact AST + JSONPath + Verified Ledger flat charts paired with PREREG-01/02 monotonic MOPHD ratchet",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-01/02: zero regression on strict schema/code execution and length-cut ceiling vs Arm_0."
+    },
+    {
+      "artifact_id": "flat_code_local_codebases_and_formal_proofs",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local monorepos, proof assistants (Lean/Coq), and domain DSLs compiled into 1-hop flat dependency charts",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents test 1-hop chart lookup + exact compiler verifier against long-context multi-hop prompting."
+    }
+  ]
+}

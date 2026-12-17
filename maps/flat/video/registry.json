@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "flat",
+  "modality": "video",
+  "math_signature": "U_a subset R^{T x H x W x C} (spatiotemporal frame chart with monotonic frame index t and optical-flow/flicker bounds)",
+  "invariants": [
+    "exact frame-index timestamps",
+    "temporal cycle residual e_cyc(t, t+1)",
+    "explicit occlusion/cut seam annotation"
+  ],
+  "kill_condition": "KILL if deterministic optical-flow / keyframe pyramid ties neural spatiotemporal chart compiler on seam recall-per-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "flat_video_spatiotemporal_chart_interlace",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Multi-pass interlaced spatiotemporal flat chart U_a(t) with temporal halo/flicker oracle H_halo(t)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: beat deterministic keyframe + optical-flow baseline on temporal seam recall per batched wall-ms."
+    },
+    {
+      "artifact_id": "flat_video_local_domain_streams",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local robotics, surgical, motion-capture, or UI-interaction video streams requiring occlusion/cut seam detection",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents test real-time temporal seam detection and ZOOM frame pulling against deterministic diff baselines."
+    }
+  ]
+}

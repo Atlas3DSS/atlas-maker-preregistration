@@ -1,0 +1,40 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "human_ab",
+  "modality": "code_symbolic_math",
+  "math_signature": "Paired (diff_A, diff_B) deterministic execution traces comparing base/unconstrained output vs Early-Abort X / Clutch / Verified Ledger",
+  "invariants": [
+    "exact exit code, unit-test diff, token count, and wall-ms per pair"
+  ],
+  "kill_condition": "KILL if human/agent A/B diff inspection shows zero net utility per batched wall-ms over Arm_0 + deterministic tooling.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ab_code_early_abort_and_clutch_diffs",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Paired execution traces showing long self-doubt failure rollout vs token-10..50 Early-Abort X escalation + VL exact fix",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-01/02: populate ONLY after empirical runs clear zero-weight scalar abort baseline."
+    },
+    {
+      "artifact_id": "ab_code_local_bugfix_and_proof_diffs",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local codebase / formal proof A/B diffs evaluating 1-hop chart retrieval vs long-context multi-hop failure modes",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External engineers submit deterministic unit-tested A/B traces on local repos."
+    }
+  ]
+}

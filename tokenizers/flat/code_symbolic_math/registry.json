@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "flat",
+  "modality": "code_symbolic_math",
+  "math_signature": "tau_code^flat: Source/Expr -> lossless CST/AST/exact-rational token stream with span byte offsets",
+  "invariants": [
+    "100% lossless round-trip to source bytes",
+    "explicit balanced-delimiter/fraction parsing",
+    "zero silent truncation"
+  ],
+  "kill_condition": "KILL if flat AST tokenization fails lossless round-trip or adds wall-ms overhead without improving verifier accuracy.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_flat_code_lossless_cst_spans",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Lossless CST/AST byte-span flat tokenizer paired with exact Verified Ledger and n-gram lookup",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-01/02: exact byte round-trip + measurable uplift over raw BPE on tool-schema / formal-syntax invariants."
+    },
+    {
+      "artifact_id": "tok_flat_code_local_dsl_grammars",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local domain-specific languages, hardware HDL, or symbolic CAS expressions testing exact flat tokenization",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External engineers test lossless grammar-aware flat tokenization against raw BPE."
+    }
+  ]
+}

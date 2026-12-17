@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "flat",
+  "modality": "text",
+  "math_signature": "tau_text^flat: UTF-8* -> V_BPE* (lossless byte-level BPE / exact string-to-ID round-trip)",
+  "invariants": [
+    "exact byte round-trip decode(encode(x)) == x",
+    "pinned tokenizer.json SHA-256",
+    "explicit fertility & seam audit"
+  ],
+  "kill_condition": "KILL any text tokenizer integration that breaks byte round-trip exactness or leaks unpinned tokenizer drift.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_flat_text_qwen35_bpe_family",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Apache-2.0 Qwen3 / Qwen3.5 dense byte-level BPE tokenizers (0.8B / 1.7B / 4B hosts; deterministic lossless UTF-8 round-trip)",
+      "hf_repo_id": "Qwen/Qwen3.5-4B",
+      "hf_url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "code_repo_url": null,
+      "revision_pin": "tokenizer.json:5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: pin tokenizer.json SHA-256 and assert decode(encode(x)) == x on target corpus."
+    },
+    {
+      "artifact_id": "tok_flat_text_local_nonlatin_agglutinative",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local non-Latin, morphologically rich, or domain-jargon text corpora auditing BPE fertility spikes and boundary seams",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External linguists/agents measure fertility ratios and tokenizer-boundary seam distortion under PREREG-02."
+    }
+  ]
+}

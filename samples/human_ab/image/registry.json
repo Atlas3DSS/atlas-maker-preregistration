@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "human_ab",
+  "modality": "image",
+  "math_signature": "Paired (img_A, img_B) visual A/B plates (coarse projected B vs shutter-compensated G_shutter * K_PSF * B vs ZOOM flat crop + halo heatmap H_halo)",
+  "invariants": [
+    "300-DPI lossless PNGs, 0 metadata leaks",
+    "exact pixel residual / SSIM / halo leakage H_halo overlay"
+  ],
+  "kill_condition": "KILL visual specialist if human visual A/B + deterministic residual cannot distinguish neural ZOOM/halo from deterministic PSF baseline.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ab_image_miniled_halo_and_zoom_pairs",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Visual A/B plates comparing fixed coarse projection vs deterministic PSF deconvolution vs Atlas-Maker ZOOM & halo H_halo overlay",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: populate ONLY if/when image atlas engine runs and clears S=0 deterministic kill check."
+    },
+    {
+      "artifact_id": "ab_image_local_visual_inspection_pairs",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local high-contrast diagrams, dense text-in-image, architectural/scientific plates where human visual A/B catches grid aliasing immediately",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External vision centaurs submit paired visual A/B plates with ground-truth seam coordinates."
+    }
+  ]
+}

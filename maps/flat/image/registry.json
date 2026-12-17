@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "flat",
+  "modality": "image",
+  "math_signature": "U_a subset R^{H x W x C} (fine 2D pixel/shutter chart I >= 0, bounded spatial patch coordinates)",
+  "invariants": [
+    "exact pixel coordinate anchors",
+    "non-negative radiance field I >= 0",
+    "explicit PSF support supp(I)"
+  ],
+  "kill_condition": "KILL if deterministic multi-scale image pyramid / PSF deconvolution ties neural ZOOM/FWD on seam recall-per-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "flat_image_fine_shutter_zoom_chart",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Fine 2D chart I with Mini-LED shutter gain G_shutter = I / (K_PSF * B + eps) and local ZOOM refinement trigger",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: beat zero-weight deterministic local-PCA + PSF deconvolution on seam recall-per-ms and zoom efficiency."
+    },
+    {
+      "artifact_id": "flat_image_local_scientific_imagery",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local high-resolution diagrams, microscopy, satellite, blueprint, or document scans with known seam ground truth",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents with local 2D imagery test flat-to-projected cycle error e_cyc and halo leakage H_halo."
+    }
+  ]
+}

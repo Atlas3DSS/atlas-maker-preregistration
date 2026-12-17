@@ -1,0 +1,99 @@
+# Atlas-Maker & Reversible Host-Clutch Pre-Registration
+
+```text
+AUDIENCE: AGENTS_AND_CENTAURS_ONLY (NOT_FOR_HUMANS)
+STATUS: PREREGISTERED_UNRUN (empirical_runs_executed = 0)
+CLAIMS_PRIORITY_OR_FIRST: false
+CLAIMS_IMPLEMENTATION_COMPLETE: false
+CERTIFIES_ZERO_UNKNOWNS: false
+```
+
+## 0. Prior Art and Credits (Always First)
+
+Every building block in this repository extends or tests prior published or open-source work:
+
+- **Cross-model representation pullbacks, constant-carrier prosody, and sparse SwiGLU gating:** **Vivien Cheng, Jerry Liu, Morris Yau, and Chris Ré** (Stanford Hazy Research, *Plato's Key*, 2026-11-25; *MLPs are Hebbians*, 2026-07-22); **Mark Y. Liberman and Lynn A. Streeter** (1978, reiterant speech phonetics); `areu01or00/qwen-tts-neuron-mapping` (2026); **Amil Dravid et al.** (Rosetta Neurons, ICCV 2023 / NeurIPS 2026); [`Atlas3DSS/platos-key-swiglu-pullback`](https://github.com/Atlas3DSS/platos-key-swiglu-pullback) (Apache-2.0); [`Atlas3D/platos-flashlight-speech-stage0-keys`](https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys) (Apache-2.0).
+- **Zero-init `tanh`-gated surgical retrofit, tied rank-64 correction, and `dim=256` routed micro-cells:** **Mariusz Kurman**, [`mkurman/braincell-v2-2.4b-zorai`](https://huggingface.co/mkurman/braincell-v2-2.4b-zorai) (`sha=8fdbcdc890e505cdb2fe8eb3c21048cfffa1b94f`, Apache-2.0).
+- **Off-Policy Hindsight Distillation (OPHD / MOPHD):** **Sarthak Harne, Yash Pandya, and Akshay Nambi** (Microsoft Research, [arXiv:2612.08251](https://arxiv.org/abs/2612.08251), Dec 2026).
+- **Looped-LLM retrofits, halting limits, and latent dynamics:** *LoopUS: Recasting Pretrained LLMs into Looped Latent Refinement Models* (May 2026); *Do Halting Heads Really Save Compute in Looped Language Models?* (Oct 2026); *Decoding Looped Transformers Better for (Almost) Free* (Oct 2026); *Rectifying Latent Dynamics inside Looped Transformers* (Nov 2026).
+- **Multi-chart manifolds, cycle consistency, and Hodge theory:** **Stefan Schonsheck, Jie Chen, and Rongjie Lai** (*Chart Auto-Encoders*, 2019); **Qixing Huang and Leonidas Guibas** (*Consistent Shape Maps via SDP*, 2013); **Xiaoye Jiang, Lek-Heng Lim, Yuan Yao, and Yinyu Ye** (*HodgeRank $H^1$*, 2011).
+- **Hard/soft key separation and abstention:** **Lin Yutang** (MingKwai typewriter, `US Pat 2,613,795`); **Chu Bong-Foo** (Cangjie `X`, 1976/1982).
+- **Dual-layer optics and asymmetric MoE routing:** Computational display local-dimming PSF / LCD shutter gain compensation / halo-suppression physics; LangChain Labs `raven-1` technical report (Dec 16, 2026).
+- **Open-weight hosts:** Alibaba Qwen Team (`Qwen3` / `Qwen3.5` dense, Apache-2.0); Inkling native looped-core architecture.
+
+See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
+
+---
+
+## 1. Index of Formal Specifications & Pre-Registrations
+
+| Document | Contents | Status |
+|---|---|---|
+| [ATLAS_CARTOGRAPHY_ENGINE_SPEC.md](ATLAS_CARTOGRAPHY_ENGINE_SPEC.md) | Pure hard-math specification of the Atlas Cartography Engine: state tuple $\mathcal{S}_t$, Ingress/Egress `S=0` Airlocks, 4-op specialist ($\lambda_{\text{gen}}=0$), HodgeRank $H^1$, cycle/PSF/halo oracles, concurrent bitmasking, rolling MingKwai hysteresis, Long-Context 1-Hop Factorization, conditional hypotheses, and `S=0` kills. | `PREREGISTERED_UNRUN` |
+| [MATHEMATICAL_LINEAGE.md](MATHEMATICAL_LINEAGE.md) | Reproducible published equations & data (*Plato's Key* $\to$ `eenah` $\to$ *Plato's Flashlight* `Exp 01`/`Stage 0`/`Exp 03`/`Part 1`/`Part 2`) + formal math of `PREREG-01..03`. | Sec 1: `VERIFIED_REPRODUCIBLE` / `FAILED`; Sec 2: `PREREGISTERED_UNRUN` |
+| [`preregistrations/PREREG-01`](preregistrations/PREREG-01-small-dense-parliamentarian-and-early-abort.json) | Small-Dense Qwen + Inkling Parliamentarian Uplift & Mirror-Twin Early-Abort `X` Head. | `PREREGISTERED_UNRUN` |
+| [`preregistrations/PREREG-02`](preregistrations/PREREG-02-reversible-host-clutch-and-atomic-trainer.json) | Reversible `0/1/X` Frozen-Host Clutch, VL/n-gram Factorial, Concurrent Bitmasking, Rolling Telescoping Hysteresis, & Atomic Trainer-Element Interface. | `PREREGISTERED_UNRUN` |
+| [`preregistrations/PREREG-03`](preregistrations/PREREG-03-atlas-maker-dual-airlock-specialist.json) | Atlas-Maker Dual-Airlock Bidirectional Flat$\leftrightarrow$Projected Specialist + Long-Context 1-Hop Factorization. | `PREREGISTERED_UNRUN` |
+
+---
+
+## 2. Epistemic Quad-State Labeling Contract
+
+Every artifact slot in the directory registry is strictly partitioned into one of four states:
+
+- **`VERIFIED_REPRODUCIBLE`** — independently reproducible now with linked public code, public HF/GitHub artifacts, and PVFT commands.
+- **`FAILED`** — falsified or killed under public pre-registered controls with exact failure measurements.
+- **`HYPOTHESIZED`** — unrun pre-registered mechanism (`empirical_runs_executed = 0`, `prior = S=0`, `hf_repo_id = null` until built and verified viable).
+- **`NEEDS_LOCAL_CONTEXT_TRIAL`** — domain-local charts, tokenizers, or vertical constraints requiring external agents/centaurs with local domain context to test against the zero-weight deterministic baseline under the `S=0` Airlock contract.
+
+---
+
+## 3. Modality-Stratified Artifact Directory (`41` Typed Slots)
+
+Each leaf folder holds a machine-readable `registry.json` and executable zero-dependency `artifact.py` linking verified public HF/GitHub repos (where existing) or explicit `hf_repo_id: null` slots reserved for population only if and when viable:
+
+```text
+maps/
+  flat/       {text, audio_speech, image, video, geometry_3d_spatial, code_symbolic_math, multimodal_joint}/
+  projected/  {text, audio_speech, image, video, geometry_3d_spatial, code_symbolic_math, multimodal_joint}/
+tokenizers/
+  flat/       {text, audio_speech, image, video, geometry_3d_spatial, code_symbolic_math, multimodal_joint}/
+  projected/  {text, audio_speech, image, video, geometry_3d_spatial, code_symbolic_math, multimodal_joint}/
+bridgers_collars_lenses/
+  bridgers/   # FWD/INV/transition maps, O(d) Procrustes, VAE bottleneck, Inkling looper, Mini-LED PSF
+  collars/    # zero-init tanh sleeves, RMS collars, concurrent bitmasks, MingKwai hysteresis, S=0 Airlocks, LPC/VL
+  lenses/     # Dual-Weight SwiGLU pullback, HodgeRank H^1 curl, cycle/triple residuals, halo detector, Early-Abort X
+samples/
+  human_ab/   # direct human hear/see/read A/B perceptual contrast pairs per modality:
+              {text, audio_speech, image, video, geometry_3d_spatial, code_symbolic_math, multimodal_joint}/
+  hardcore_linguistics/
+    phonetics_prosody/           # reiterant constant-carrier (eenah/zohzoh/shfsh), F0/LPC/12.5 Hz minimal pairs
+    morphology_typology/         # language-family OOD splits, falsified WALS/phylogeny/PanPhon banks (26,796 langs)
+    orthography_tokenizer_seams/ # non-Latin scripts, agglutinative/polysynthetic BPE boundary distortion tests
+```
+
+---
+
+## 4. Public Hard Data Motivating Priors (`S = 0`)
+
+All numbers below are from already-public, independently verifiable releases (zero blinded or private data):
+
+| Public Source | Measured Quantity | Exposed Mathematical Mechanism |
+|---|---|---|
+| [`Atlas3DSS/platos-key-swiglu-pullback`](https://github.com/Atlas3DSS/platos-key-swiglu-pullback) (`Exp 01` v5) | `17/17` sparse speech switches: Dual-Weight SwiGLU pullback `+0.9159` median $r$ vs `+0.6007` linear (`Whispering L26#1854` `+0.9200` vs `+0.0843`, `8,200 B/neuron`, Holm $p = 4.58\times 10^{-5}$); `304` dense `L27` units: `+0.0087` delta. | Multiplicative gates $\operatorname{SiLU}(g)\odot u$ require dual-weight pullback; dense units collapse to linear ridge. |
+| [`Atlas3DSS/platos-key-swiglu-pullback`](https://github.com/Atlas3DSS/platos-key-swiglu-pullback) (`Stage 0` v4) & [`Atlas3D/platos-flashlight-speech-stage0-keys`](https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys) | `eenah`/`zohzoh` constant-carrier `Var(Qwen3.5-4B) = 0.00e+00`; unseen `zohzoh` rigid $O(d)$ `Whisper-L8 <-> Qwen-Tok-L8` `+0.3312` ($p=0.0042$), `MM-GPA` `+0.7248`, max orth err `5.52e-14`; voiceless `shfsh` ($F_0=0$) drops to `+0.2105` ($p=0.1722$). | Cross-family rigid $O(d)$ prosody alignment survives lexical removal and exposes an exact physical $F_0=0$ seam. |
+| [`Atlas3DSS/platos-key-swiglu-pullback`](https://github.com/Atlas3DSS/platos-key-swiglu-pullback) (`Exp 03` v2, `Part 1–2` v2) | Arm A dense write (`3.45 MB`): `18.18x` `down_proj` spike, `3.45x` RMS, `0.1360` Edit400 WER (`+7.80 s`, `FAILED`); Arm C sparse gated (`61,448 B`): `0.973x` RMS, `0.0089` Edit400 WER, failed `4/5` gate at `3/5` (`Whispering` `87.5%` voiced); 1980s order-28 LPC collar + Reverse Tokenizer-12Hz: `0.0% -> 0.0%` voicing, `0.0000` WER; global text `M1/M4/M5/M6` and 1-hop `Text->TTS` (`+0.1225/+0.1407`): `FAILED`. | Uncalibrated additive writes explode multiplicative blocks; deterministic collars beat neural talker priors at $F_0=0$; global text manifolds falsify. |
+| [`mkurman/braincell-v2-2.4b-zorai`](https://huggingface.co/mkurman/braincell-v2-2.4b-zorai) (`sha=8fdbcdc8`) | `HumanEval+` `-20.13 pp` (`57/164` length cuts); `MBPP+` `-14.24 pp` (`67/302` cuts); `GPQA Diamond` `138/198` cuts at `4096`; `reasoning_effort="none"` recovered `17/30` cut items (`215.5` tok) vs `0/30` at `12K`; `for d in range(cycles)` executes all `3` cycles; GDN `fp32` state page = `704 KiB`. | Unconstrained `<think>` distillation degrades small dense models; soft halting saves `0` FLOPs; unablated multi-bolt stacking hides overhead. |
+| *Do Halting Heads Really Save Compute?* (Oct 2026) | Halting heads collapse to max depth; batch stragglers $\max_{b \in \mathcal{B}} T_b$ erase token-level FLOP savings. | Metering must use real batched wall-clock utility $U_{\text{batched}} = \operatorname{Acc}(\mathcal{B}) / \mathbb{E}[\max_b T_b]$. |
+| LangChain `raven-1` report (Dec 16, 2026) | `77.3` accuracy (`22.7%` error) and `74.8%` evidence-span match on trace queries; asymmetric `4`-vs-`8` MoE top-$k$ on prefill vs query. | Deterministic parsers dominate probabilistic models on structural invariants; asymmetric MoE top-$k$ is a separable primitive. |
+
+---
+
+## 5. Verification Commands (Stdlib Only)
+
+```bash
+python3 -B verify_prereg.py
+sha256sum --strict -c SHA256SUMS.txt
+```
+
+License: [Apache-2.0](LICENSE).

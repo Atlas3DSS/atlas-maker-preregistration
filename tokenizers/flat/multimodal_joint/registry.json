@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "flat",
+  "modality": "multimodal_joint",
+  "math_signature": "tau_joint^flat: bigsqcup_mu X_mu -> canonical interleaved typed-envelope stream with SHA-256 chunk headers",
+  "invariants": [
+    "unambiguous length-prefixed modality framing",
+    "bit-exact cross-modality offset alignment",
+    "zero implicit coercion"
+  ],
+  "kill_condition": "KILL if framing allows cross-modality collision or drops exact byte/timestamp provenance.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_flat_multimodal_typed_envelope_stream",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Length-prefixed deterministic multimodal envelope stream for Ingress S=0 Airlock ingestion",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: 0 framing collisions and bit-exact deterministic replay across PYTHONHASHSEED=1 vs 999."
+    },
+    {
+      "artifact_id": "tok_flat_multimodal_local_aligned_bundles",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local multi-sensor synchronized streams (audio+video+text+telemetry) testing deterministic envelope framing",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents verify zero-drift timestamp alignment across local sensor bundles."
+    }
+  ]
+}

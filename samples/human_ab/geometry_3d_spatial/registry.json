@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "human_ab",
+  "modality": "geometry_3d_spatial",
+  "math_signature": "Paired (render_A, render_B) 3D wireframe/UV seam renders contrasting smooth global distortion vs explicit seam/bridge/singularity atlas",
+  "invariants": [
+    "exact UV distortion & HodgeRank H^1 curl color map",
+    "explicit deg-{1,2} peak and singularity markers"
+  ],
+  "kill_condition": "KILL if visual A/B + exact e_cyc / e_tri metrics fail to beat deterministic UV/Procrustes/H^1 baseline.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ab_geom3d_seam_and_singularity_renders",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Paired 3D renders showing forced-smooth distortion vs dual-airlock explicit seam/ridge/bridge/singularity atlas",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: populate ONLY after 3D atlas runs clear S=0 deterministic kill check."
+    },
+    {
+      "artifact_id": "ab_geom3d_local_cad_mesh_inspections",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local 3D CAD/architectural mesh A/B renders inspected by engineers for subtle non-manifold and UV-seam defects",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External 3D centaurs provide local seam-annotated meshes for A/B rendering."
+    }
+  ]
+}

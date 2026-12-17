@@ -1,0 +1,54 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "hardcore_linguistics",
+  "modality": "orthography_tokenizer_seams",
+  "math_signature": "Controlled orthographic & script minimal pairs (abjads, abugidas, syllabaries, logographs, diacritic-stripped vs full, code-switching) probing flat-BPE seam fracture and non-Latin recovery",
+  "invariants": [
+    "strict Latin-free script evaluation",
+    "exact BPE fertility & morpheme-boundary alignment error",
+    "explicit reporting of script-recovery failures"
+  ],
+  "kill_condition": "KILL script-invariance claim if strict Latin-free recovery fails pre-registered AUROC floor or BPE boundary seams destroy downstream parity.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ling_orthography_gemma4_latin_free_fail",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Gemma-4 L24 strict Latin-free script recovery failed pre-registered bar (0.6386 AUROC)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Exp02-V5",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Exp 02 V5."
+    },
+    {
+      "artifact_id": "ling_orthography_prereg02_twiddler_seam_probes",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Controlled tokenizer/orthography boundary perturbation seam probes testing whether Reversible 0/1/X Clutch detects seam distortion and escalates to exact VL/n-gram lookup",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-02: must beat zero-weight fertility/entropy detector on seam recall-per-ms."
+    },
+    {
+      "artifact_id": "ling_orthography_local_script_minimal_pairs",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Specialist orthographic samples needed from linguists: Arabic/Hebrew unvocalized vs vocalized abjad minimal pairs, Indic/Ethiopic abugida ligature seams, CJK radical/homophone pairs, tonal diacritic stripping (Vietnamese/Yoruba), and low-resource code-switching",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External linguists test flat-BPE seam fracture and local flat-chart airlocks on real non-Latin minimal pairs."
+    }
+  ]
+}

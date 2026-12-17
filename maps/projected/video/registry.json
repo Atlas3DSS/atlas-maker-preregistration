@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "projected",
+  "modality": "video",
+  "math_signature": "V_video subset R^{T_c x H_c x W_c x d_z} (temporally condensed projected chart + looped latent trajectory y^{(k)}(t))",
+  "invariants": [
+    "temporal contraction ||Delta^{(k)}|| < alpha ||Delta^{(k-1)}||",
+    "cut/occlusion seam preservation"
+  ],
+  "kill_condition": "KILL if single-pass framewise deterministic baseline matches multi-pass looped video projection on batched wall-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "proj_video_looped_spatiotemporal_manifold",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Inkling looped condensation + VAE temporal bottleneck for coarse-to-fine video atlas projection",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: LOO-prune looper and VAE independently against single-pass and deterministic baselines."
+    },
+    {
+      "artifact_id": "proj_video_local_video_encoders",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local video foundation model latent spaces audited for temporal seams, motion-blur halos, and shot-boundary singularities",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents test temporal cycle error e_cyc and HodgeRank H^1 curl across overlapping video clips."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "projected",
+  "modality": "video",
+  "math_signature": "tau_video^proj: R^{T x H x W x C} -> 3D causal spatiotemporal VAE / discrete video token grid",
+  "invariants": [
+    "causal temporal framing",
+    "explicit temporal flicker/halo residual H_halo(t)",
+    "cut-boundary seam integrity"
+  ],
+  "kill_condition": "KILL if 3D video tokenizer smears rapid cuts/small text without flagging CHECK_SEAM / ZOOM.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_proj_video_causal_3d_vae_tokens",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Causal spatiotemporal VAE projected video tokens coupled to Egress temporal cycle/halo verifier",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: verify cut/occlusion seam recall-per-ms > deterministic keyframe baseline."
+    },
+    {
+      "artifact_id": "tok_proj_video_local_video_vaes",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local causal video VAEs / discrete tokenizers tested for motion-smear halos and frame-drop singularities",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External video researchers audit projected video tokenizers on high-contrast/text-in-video clips."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "projected",
+  "modality": "multimodal_joint",
+  "math_signature": "tau_joint^proj: X_mu -> shared/bridged projected codebooks with explicit modality-boundary bridge tags",
+  "invariants": [
+    "no silent cross-modal collapse",
+    "explicit per-stream bitmask isolation m_{b,i} in {0,1,X}"
+  ],
+  "kill_condition": "KILL if unified projected codebook degrades any single modality's hard invariants vs modality-specific codecs.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_proj_multimodal_bridged_codebook",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Modality-typed projected tokenizers linked by explicit verified bridges rather than one lossy shared quantizer",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-02/03: zero bystander drift + positive batched accuracy-per-ms over unified baseline."
+    },
+    {
+      "artifact_id": "tok_proj_multimodal_local_omnimodal_codecs",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local unified audio/vision/text tokenizers audited for cross-modal interference and capacity dilution",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents test cross-modal interference using constant-carrier / isolated-modality null probes."
+    }
+  ]
+}

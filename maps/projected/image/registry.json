@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "projected",
+  "modality": "image",
+  "math_signature": "V_image subset R^{H_c x W_c x d_z} (coarse backlight zone projection B = P_FWD(I) + continuous VAE latent z)",
+  "invariants": [
+    "non-negative zone projection B >= 0",
+    "calibrated VAE posterior trace tr(diag(sigma_phi^2))",
+    "PSF convolution check K_PSF * B"
+  ],
+  "kill_condition": "KILL if deterministic coarse-zone downsampling + PCA + PSF deconvolution beats neural projected image map on seam recall-per-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "proj_image_miniled_coarse_zone_vae",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Coarse zone grid B = P_FWD(I) + continuous VAE latent z for image chart condensation and ZOOM uncertainty triggering",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: beat zero-weight deterministic coarse-zone + PSF baseline; LOO-prune VAE if drop <= eps."
+    },
+    {
+      "artifact_id": "proj_image_local_vision_backbones",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local ViT / CNN / diffusion latent projections tested for grid blind spots, seam ridges, and O(d) cross-encoder bridges",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents evaluate projected vision manifolds on local image domains with exact ground-truth geometry."
+    }
+  ]
+}

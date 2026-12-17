@@ -1,0 +1,67 @@
+{
+  "schema_version": "atlas-prereg/v1",
+  "prereg_id": "PREREG-03",
+  "title": "Atlas-Maker: Dual-Airlock Bidirectional Flat-to-Projected Cartography Specialist (Closed Dynamical System)",
+  "created_utc": "2026-12-17T02:56:00Z",
+  "status": "PREREGISTERED_UNRUN",
+  "empirical_runs_executed": 0,
+  "claims_priority_or_first": false,
+  "claims_implementation_complete": false,
+  "certifies_zero_unknowns": false,
+  "default_prior": "S=0_ASSUME_CRAP",
+  "audience": "agents_and_centaurs_only",
+  "prerequisite_gates": [
+    "Gate A: Bidirectional lens and rolling-telescoping baseline sealed and audited",
+    "Gate B: Small-weight cross-model scaling baseline sealed and audited",
+    "Gate C: Calibrated seam and blind-spot detector baselines sealed and audited",
+    "Gate D: Canonical cycle-consistency oracle (Huang & Guibas 2013, g_CA g_BC g_AB ~ I) verified",
+    "Gate E: Official public-domain / CC BY-SA narrow flat-map corpus (zero scraping) prepared",
+    "Gate F: PREREG-01 and PREREG-02 reversible 0/1/X clutch and atomic trainer interface verified"
+  ],
+  "core_design_hypothesis": "Rather than preserving generalist fluency, intentionally accept high generalist language loss ('mega loss elsewhere') to dedicate 100% of a compact specialist architecture plus deterministic micromachine oracles to compiling verified atlases (narrow flat charts + verified transition maps + seam/halo receipts) over arbitrary noisy domains.",
+  "closed_dynamical_system_components": {
+    "ingress_airlock": "S=0 deterministic flat-chart schema normalizer + exact byte/JSONPath/coordinate anchors + Verified Ledger / n-gram memory.",
+    "specialist_core": [
+      "Compact Apache-2.0 Qwen dense backbone (0.8B / 1.7B)",
+      "Inkling native looped-core element for iterative multi-pass grid condensation",
+      "Continuous VAE latent bottleneck providing smooth condensation and calibrated uncertainty for ZOOM decisions"
+    ],
+    "egress_airlock": "S=0 deterministic round-trip cycle-consistency residual (||x - F^{-1}(F(x))||) + combinatorial HodgeRank H^1 curl verifier + Verified Ledger receipts.",
+    "dual_layer_display_physics_mapping": {
+      "coarse_backlight_zone_condensation": "FWD (Flat -> Projected)",
+      "psf_deconvolution_and_shutter_gain": "INV (Projected -> Flat)",
+      "fine_shutter_resolution_pull": "ZOOM (request tighter 2D flat map where local curvature/PSF blur spikes)",
+      "local_dimming_halo_bloom_leakage": "CHECK_SEAM / X (detect hidden contradiction in forward-vs-reverse overlap interference zone)"
+    }
+  },
+  "four_specialist_operations_only": [
+    "FWD: Project narrow 2D flat chart into shared manifold space.",
+    "INV: Pull projected state back down into exact inspectable 2D flat chart.",
+    "ZOOM: Decide when local curvature / foveal aliasing requires pulling a tighter 2D flat chart.",
+    "CHECK_SEAM (X): Decide when forward-vs-reverse overlap interference signals hidden contradiction / halo leakage requiring inspection or escalation."
+  ],
+  "long_context_1hop_factorization": {
+    "regime": "Large context window L <= L_max with weak native multi-hop depth (Acc_native(H, L) <= p_1(L)^H * exp(-lambda_H * L))",
+    "hypothesis": "Partitioning long context into bounded flat charts ingested in 1-hop passes + exact deterministic edge composition in Egress Airlock + bounded ZOOM local readbacks might keep H-hop accuracy scaling with (1 - eps_1(L_loc))^m rather than collapsing with H and L.",
+    "kill_condition": "KILL_1HOP_NEURAL_FACTORIZATION: Falsified if deterministic zero-weight BM25/SQLite index + 1-hop local prompt matches or exceeds batched accuracy-per-ms."
+  },
+  "stratified_mosaic_and_conditioning_fiber": {
+    "topology": "Non-global-manifold stratified mosaic G_t = (A_t, E_t, T_t) preserving basins, valleys, seams, ridges, bridges, sparse-degree peaks (deg in {1, 2}), and true singularities without forced smooth interpolation.",
+    "conditioning_fiber": "Non-stationary context fiber c = (t_epoch, g_geo, s_soc); charts/transitions/thresholds are fiber-indexed, strictly ordered by mechanical informational utility U_mech = I(X;Y|c)/(MDL + lambda_E * Delta_E_fric), with bounded-scope elastic flexibility within friction-energy budget delta_E."
+  },
+  "prior_art_credits": [
+    "Schonsheck, Chen, & Lai, Chart Auto-Encoders for Manifold Structured Data (2019) & Variational Atlas Autoencoders",
+    "Cycle-consistent neural UV/surface parameterization",
+    "Huang & Guibas, Consistent Shape Maps via Semidefinite Programming (2013)",
+    "Jiang et al., Statistical Ranking and Combinatorial Hodge Theory / HodgeRank H^1 (2011)",
+    "Computational display Mini-LED local-dimming PSF and halo compensation physics",
+    "Mariusz Kurman (mkurman/braincell-v2-2.4b-zorai, sha 8fdbcdc8, Apache-2.0)",
+    "Harne, Pandya, & Nambi (arXiv:2612.08251), LoopUS (May 2026), Do Halting Heads Really Save Compute? (Oct 2026)"
+  ],
+  "kill_conditions": [
+    "KILL_NEURAL_TRANSLATOR: Must beat a zero-weight deterministic baseline (local chart PCA + orthogonal Procrustes transitions + exact HodgeRank H^1 curl + exact cycle-consistency residual + deterministic PSF/deconvolution) on seam recall-per-ms at matched FPR and zoom-call efficiency. If the deterministic baseline ties or wins, kill the neural specialist and ship the pure deterministic micromachine atlas.",
+    "KILL_VAE_LOO: Run Leave-One-Out ablation removing the continuous VAE bottleneck (Qwen+Inkling only). If removing the VAE costs <= epsilon on seam recall-per-ms or zoom calibration, evict the VAE.",
+    "KILL_LOOPER_LOO: Run Leave-One-Out ablation removing iterative multi-pass looping (single-pass dense Qwen only). If single-pass ties batched wall-ms performance, evict the looper."
+  ],
+  "adjudication_rule": "Symmetric 99% bootstrap CI exclusion around substantive thresholds with Holm-Bonferroni correction; straddling CIs adjudicate strictly as NOT_KNOWABLE. All empirical evaluation runs strictly blinded until audited."
+}

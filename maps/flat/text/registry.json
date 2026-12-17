@@ -1,0 +1,54 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "flat",
+  "modality": "text",
+  "math_signature": "U_a subset Sigma* x JSONPath x [0, L_max], diam(U_a) <= D_max",
+  "invariants": [
+    "RFC-8259 finite schema",
+    "SHA-256 byte anchors",
+    "1-hop local span bound L_loc << L_max"
+  ],
+  "kill_condition": "KILL if zero-weight BM25/SQLite flat index + 1-hop prompt matches neural flat-map ingestion on accuracy-per-batched-ms.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "flat_text_long_context_1hop_charts",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Partition X = bigsqcup U_a for 1-hop chart ingestion under L <= L_max with deterministic ledger anchors",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/atlas-maker-preregistration",
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03 H_1hop-LC: beat deterministic BM25/SQLite + 1-hop prompt on batched accuracy/ms at H >= 3"
+    },
+    {
+      "artifact_id": "flat_text_raven1_probabilistic_trace_queries",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Probabilistic trace query answering without exact deterministic parser (77.3% acc, 74.8% span match on LangChain raven-1 public report)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Public Technical Report",
+      "pvft_or_kill_criterion": "Public report shows 22.7% error on structural trace queries where deterministic AST/JSONPath parser achieves exact invariance."
+    },
+    {
+      "artifact_id": "flat_text_local_domain_charts",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Domain-local bounded flat charts (legal, clinical, non-English, proprietary corpora) ingested via Ingress S=0 Airlock",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents/centaurs with local corpora test against zero-weight SQLite/BM25 baseline under S=0 Airlock."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "flat",
+  "modality": "audio_speech",
+  "math_signature": "tau_audio^flat: PCM(24 kHz) -> deterministic acoustic frames (STFT / log-mel / order-28 Burg LPC residual + excitation)",
+  "invariants": [
+    "zero neural weights",
+    "exact physical F0=0 excitation preservation",
+    "WER = 0.0000 on LPC whisper collar"
+  ],
+  "kill_condition": "KILL any flat acoustic front-end that hallucinates voicing on F0=0 inputs or loses deterministic replay.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_flat_audio_lpc28_whisper_collar",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "1980s order-28 Burg LPC flat acoustic decomposition: 0.0% pYIN voicing, F0=0.0 Hz, WER=0.0000, log_mel_corr=0.9625 through Reverse Tokenizer-12Hz",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Exp03-v2",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Exp 03 v2 LPC Whisper Collar."
+    },
+    {
+      "artifact_id": "tok_flat_audio_local_non_speech_acoustics",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local bioacoustic, musical, industrial, or phonetically extreme audio front-ends (deterministic wavelet/LPC/cepstral)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External researchers test deterministic flat audio decompositions against neural audio tokenizers."
+    }
+  ]
+}

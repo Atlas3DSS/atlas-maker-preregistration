@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "flat",
+  "modality": "geometry_3d_spatial",
+  "math_signature": "U_a subset R^2 -> R^3 (bounded UV chart / local tangent plane with exact mesh/edge/seam incidence)",
+  "invariants": [
+    "exact SE(2)/SE(3) invariance",
+    "explicit branch-cut and vertex-singularity indices (deg in {1,2})",
+    "non-manifold seam preservation"
+  ],
+  "kill_condition": "KILL if deterministic UV/Procrustes/HodgeRank H^1 geometry verifier matches or beats neural chart compiler.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "flat_geom3d_uv_atlas_charts",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Bounded 2D UV flat charts with explicit triple-overlap e_tri and HodgeRank H^1 curl on mesh/CAD seams",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: beat deterministic local PCA + O(d) Procrustes + exact e_cyc + HodgeRank H^1 on seam recall-per-ms."
+    },
+    {
+      "artifact_id": "flat_geom3d_local_cad_and_architecture",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local 3D meshes, CAD parts, GIS terrain tiles, or non-Euclidean settlement layouts with known topology seams",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External engineers/agents test flat-chart seam detection under exact SE(2)/SE(3) invariance."
+    }
+  ]
+}

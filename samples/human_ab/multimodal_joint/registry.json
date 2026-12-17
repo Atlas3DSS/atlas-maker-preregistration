@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "human_ab",
+  "modality": "multimodal_joint",
+  "math_signature": "Paired cross-modal A/B inspection bundles (audio+video+image+text aligned) highlighting cross-modal contradiction seams",
+  "invariants": [
+    "synchronized timestamps/offsets across all modalities",
+    "explicit Egress Airlock receipt per bundle"
+  ],
+  "kill_condition": "KILL if synchronized multimodal A/B fails to expose contradictions missed by single-modality inspection.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ab_multimodal_cross_modal_seam_bundles",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Synchronized A/B bundles contrasting silent cross-modal hallucination vs explicit CHECK_SEAM (X) contradiction flag",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: populate ONLY if/when joint Atlas-Maker clears deterministic baseline."
+    },
+    {
+      "artifact_id": "ab_multimodal_local_aligned_audits",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local audio+video+text+3D A/B contradiction cases curated by domain centaurs",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External centaurs test cross-modal contradiction seams under Ingress/Egress S=0 Airlocks."
+    }
+  ]
+}

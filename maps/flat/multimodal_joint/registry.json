@@ -1,0 +1,41 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "maps",
+  "layer": "flat",
+  "modality": "multimodal_joint",
+  "math_signature": "U_a subset bigsqcup_{mu in M_mod} U_{a,mu} with explicit cross-modal timestamp/anchor alignment and seam tags",
+  "invariants": [
+    "explicit modality provenance tag per anchor",
+    "zero forced smooth interpolation across modality singularities"
+  ],
+  "kill_condition": "KILL if modality-isolated deterministic indices + explicit join keys outperform joint neural flat charts.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "flat_multimodal_stratified_mosaic_index",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Stratified mosaic simplicial 2-complex G_t = (A_t, E_t, T_t) connecting basins, valleys, seams, ridges, bridges, deg-{1,2} peaks, and true singularities",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: verify stratified seam/singularity recall-per-ms > deterministic baseline without hallucinating smooth bridges."
+    },
+    {
+      "artifact_id": "flat_multimodal_local_sensor_fusion",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local paired text+image+video+audio+3D telemetry datasets with ground-truth cross-modal contradiction seams",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External agents/centaurs evaluate cross-modal contradiction detection under Ingress/Egress S=0 Airlocks."
+    }
+  ]
+}

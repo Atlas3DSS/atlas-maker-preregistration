@@ -1,0 +1,43 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "samples",
+  "layer": "hardcore_linguistics",
+  "modality": "phonetics_prosody",
+  "math_signature": "Reiterant constant-carrier phonetic minimal pairs (Liberman & Streeter 1978 lineage): fixed segmental string w, controlled F0 / intensity / voicing / aperiodicity contours at 12.5 Hz",
+  "invariants": [
+    "exact 0.00e+00 lexical text-LLM variance within carrier",
+    "explicit F0=0 voiceless control (shfsh)",
+    "order-28 Burg LPC & pYIN acoustic ground truth",
+    "12.5 Hz exact frame sync"
+  ],
+  "kill_condition": "KILL acoustic-prosodic alignment claim if unseen voiced carrier falls below rigid r_F=+0.25 (Holm p<0.05) or fails to separate voiced prosody from F0=0 voiceless noise.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "ling_phonetics_eenah_zohzoh_shfsh_144",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "144-clip constant-carrier reiterant speech corpus (eenah/baba/mama/googoo FIT; unseen voiced zohzoh OOD; voiceless fricative F0=0 shfsh seam) with FIT-only rigid O(d) keys & 3-family MM-GPA (+0.7248, 100% contour LOO) + 17/17 sparse paralinguistic switches (+0.9159 DualWeight_SwiGLU)",
+      "hf_repo_id": "Atlas3D/platos-flashlight-speech-stage0-keys",
+      "hf_url": "https://huggingface.co/Atlas3D/platos-flashlight-speech-stage0-keys",
+      "code_repo_url": "https://github.com/Atlas3DSS/platos-key-swiglu-pullback",
+      "revision_pin": "Stage0-v4",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PVFT: git clone platos-key-swiglu-pullback && python3 -B scripts/verify_repo.py + HF Stage-0 keys."
+    },
+    {
+      "artifact_id": "ling_phonetics_local_field_recordings",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Specialist phonetic minimal pairs needed from linguists with local context: lexical tone contours (Mandarin/Cantonese/Yoruba/Thai), phonation contrasts (modal/breathy/creaky/voiceless), clicks/ejectives/implosives, gemination, and reiterated prosodic focus",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External phoneticians run FIT-only O(d) + Reverse-Codec split + LPC decomposition to map surviving phonetic basins vs true articulatory/acoustic singularities."
+    }
+  ]
+}

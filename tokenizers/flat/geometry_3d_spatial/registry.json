@@ -1,0 +1,42 @@
+{
+  "schema_version": "atlas-cartography-registry/v1",
+  "audience": "agents_and_centaurs_only",
+  "category": "tokenizers",
+  "layer": "flat",
+  "modality": "geometry_3d_spatial",
+  "math_signature": "tau_geom3d^flat: Mesh/Graph -> exact vertex/half-edge/face canonical token stream + exact rational/quantized coordinates",
+  "invariants": [
+    "canonical traversal determinism",
+    "exact topological incidence preservation",
+    "explicit boundary/non-manifold edge tokens"
+  ],
+  "kill_condition": "KILL any flat 3D tokenizer that breaks watertight/non-manifold incidence round-trip.",
+  "claims_priority_or_first": false,
+  "certifies_zero_unknowns": false,
+  "entries": [
+    {
+      "artifact_id": "tok_flat_geom3d_halfedge_canonical_stream",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Deterministic canonical half-edge + local UV chart flat tokenizer with exact round-trip incidence check",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: 0.0 topological incidence diff on round-trip; beat naive vertex-list serialization on seam detection."
+    },
+    {
+      "artifact_id": "tok_flat_geom3d_local_mesh_corpora",
+      "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
+      "empirical_runs_executed": 0,
+      "math_object": "Local STL/OBJ/STEP/GIS geometry corpora testing canonical flat serialization on non-manifold and high-genus meshes",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "External CAD/3D agents test round-trip topological invariants on local geometry datasets."
+    }
+  ]
+}
