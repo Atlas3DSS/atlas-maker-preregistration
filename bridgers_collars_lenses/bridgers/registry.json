@@ -63,6 +63,18 @@
       "pvft_or_kill_criterion": "PREREG-02: must strictly beat always-ON Comito rotation, 1D mean-shift, Ridge, and untouched base on OOD PopQA/TriviaQA net accuracy and R->W collateral damage."
     },
     {
+      "artifact_id": "bridger_stacx_spectral_functional_groups_fg1_fg4_fg5_fg6",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Atomized spectral functional groups from Dai, Li & Schuurmans (STACX Lab, Dec 2026) restricted fiber-locally under S=0: FG-1 local PMI operator P(x,x'|c)/(P(x|c)P(x'|c)), FG-4 unbiased i!=j U-statistic covariance penalty (B>=2), FG-5 clean->noisy vs noisy->clean FWD/INV mirror asymmetry, FG-6 Projected Representation Learning (orthonormal regression onto deterministic flat-chart statistics h(x') with 0 negatives/EMA/batch-stats)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://stacx-lab.github.io/blog/what-is-ssl-learning/",
+      "revision_pin": "2026-12",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-03: S=0 assume-nothing test — kill FG-4/FG-6 if finite-sample variance or accuracy-per-batched-ms fails to beat deterministic local PCA/Procrustes or standard minibatch training."
+    },
+    {
       "artifact_id": "bridger_arm_a_dense_linear_write_pushforward",
       "epistemic_status": "FAILED",
       "empirical_runs_executed": 1,

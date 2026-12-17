@@ -12,7 +12,7 @@ INTERPRETIVE_SEMANTICS: NONE (formal objects, operators, invariants, and conditi
 ## 0. Prior Art and Credits (Always First)
 
 All mathematical primitives below extend or test published prior work:
-- **Vivien Cheng, Jerry Liu, Morris Yau, Chris Ré** (*Plato's Key*, Stanford Hazy Research, 2026-11-25; *MLPs are Hebbians*, 2026-07-22); **Ludovico Comito** (`ludocomito/platonic-self-refinement`, `sha=59bc7469`, MIT, Dec 14, 2026); `areu01or00/qwen-tts-neuron-mapping` (2026); **Mark Y. Liberman & Lynn A. Streeter** (1978); **Amil Dravid et al.** (Rosetta Neurons, ICCV 2023 / NeurIPS 2026); `Atlas3DSS/platos-key-swiglu-pullback` (Apache-2.0); `Atlas3D/platos-flashlight-speech-stage0-keys` (Apache-2.0).
+- **Vivien Cheng, Jerry Liu, Morris Yau, Chris Ré** (*Plato's Key*, Stanford Hazy Research, 2026-11-25; *MLPs are Hebbians*, 2026-07-22); **Bo Dai, Na Li, Dale Schuurmans** (STACX Lab, *Spectral Ghost in Representation Learning*, Dec 2026); **Ludovico Comito** (`ludocomito/platonic-self-refinement`, `sha=59bc7469`, MIT, Dec 14, 2026); `areu01or00/qwen-tts-neuron-mapping` (2026); **Mark Y. Liberman & Lynn A. Streeter** (1978); **Amil Dravid et al.** (Rosetta Neurons, ICCV 2023 / NeurIPS 2026); `Atlas3DSS/platos-key-swiglu-pullback` (Apache-2.0); `Atlas3D/platos-flashlight-speech-stage0-keys` (Apache-2.0).
 - **Mariusz Kurman** (`mkurman/braincell-v2-2.4b-zorai`, `sha=8fdbcdc890e505cdb2fe8eb3c21048cfffa1b94f`, Apache-2.0).
 - **Sarthak Harne, Yash Pandya, Akshay Nambi** (*Off-Policy Hindsight Distillation*, `arXiv:2612.08251`, Dec 2026).
 - **Looped-LLM & halting literature:** *LoopUS* (May 2026), *Do Halting Heads Really Save Compute in Looped Language Models?* (Oct 2026), *Decoding Looped Transformers Better for (Almost) Free* (Oct 2026), *Rectifying Latent Dynamics inside Looped Transformers* (Nov 2026).
@@ -175,6 +175,13 @@ For a shared frozen host $F_0$ serving concurrent batch $\mathcal{B} = \{1, \dot
    - **Hardware-Roofline Policy Functional & Break-Even Handoff Gate:**
      $$\pi^\star = \arg\max_{\pi \in \Pi_{\text{feasible}}(\mathcal{I}_{\text{hard}})} \frac{\operatorname{Acc}(\pi)}{\mathbb{E}[J_{\text{tok}}(\pi;\,\text{hw}, B, L)]}, \qquad \text{handoff}_{\text{KV}} = 1 \iff \Delta T_{\text{exposed}}(\text{link}, L) < \Delta T_{\text{decode\_saved}}(\text{hw}, L_{\text{out}})$$
      **Kill:** Falsified if a short fixed chain or static per-stream budget achieves $\ge$ accuracy per Joule and per batched wall-ms across multi-stream loads ($B \in \{1, 2, 4, 8, 16\}$).
+7. **Atomized Spectral Functional Groups (adapted from Dai, Li & Schuurmans, Dec 2026; strictly fiber-local under `S = 0`):**
+   - **Fiber-Local PMI Operator (`FG-1`):** Inside a single chart basin $U_a(c)$ (NOT globally across seams/singularities), paired views $(x, x')$ define local kernel $\frac{P(x, x' \mid c)}{P(x \mid c) P(x' \mid c)} = \langle \phi_a(x), \phi_a(x') \rangle$, unique up to $O(d)$ across model families sharing the same conditional operator.
+   - **Parametrization-Matched Readout Invariant (`FG-2`):** Whenever an asymmetric projector or multiplicative gate sits between encoder and inner product, the readout lens MUST invert/match that parametrization (linear probe for linear layers; Dual-Weight SwiGLU pullback $(\hat{w}_g, \hat{w}_u)$ for sparse switches; attention head for patch decoders).
+   - **Shared-Output Condition Alignment (`FG-3`):** In $\log P(y \mid p, \bar x) \propto \upsilon(p, \bar x)^\top \psi(y)$ with prompt-invariant $\psi(y)$, chart-local prefill rotation $R_a(s_i)$ acts strictly on condition features $\upsilon$ to align with frozen $\psi(y)$.
+   - **Unbiased Small-Batch Pairwise U-Statistic (`FG-4`):** Drop $i = j$ self-pairs in squared covariance penalties ($\frac{1}{B(B-1)}\sum_{i \ne j} a_i a_j$) to eliminate $O(1/B)$ bias for any batch size $B \ge 2$.
+   - **Noise-Side Mirror Asymmetry (`FG-5`):** Clean-to-noisy `FWD` (diffusion-side, clean features kept) and noisy-to-clean `INV` (DAE-side, noisy features kept) are distinct mirror operators in $\exp(\upsilon(\text{cond})^\top \psi(\text{tgt}))$, never interchangeable.
+   - **Orthonormal Fixed-Target Regression (`FG-6`):** Regressing $\phi_a(x)$ onto deterministic flat-chart Ingress statistics $h(x')$ through an orthonormal head requires `0` negative samples, `0` EMA copy, and `0` large-batch statistics (**Kill:** evict if finite-sample variance or downstream accuracy-per-ms underperforms plain local PCA/Procrustes or standard ELBO).
 
 ---
 

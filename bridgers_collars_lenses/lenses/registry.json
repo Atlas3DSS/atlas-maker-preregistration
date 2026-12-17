@@ -63,6 +63,18 @@
       "pvft_or_kill_criterion": "PREREG-01 Arm 3 & PREREG-03: p_X(t) must beat zero-weight entropy/margin/repeat scalar gate at matched escalation rate."
     },
     {
+      "artifact_id": "lens_stacx_parametrization_matched_readout_fg2_fg3",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Parametrization-matched readout invariant (FG-2: readout head must match build parametrization — linear for linear layers, DualWeight_SwiGLU for sparse multiplicative switches, attention for patch decoders) and shared output basis psi(y) vs prompt-conditioned upsilon(p, x_bar) alignment (FG-3), adapted from Dai, Li & Schuurmans (STACX Lab, Dec 2026)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://stacx-lab.github.io/blog/what-is-ssl-learning/",
+      "revision_pin": "2026-12",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "S=0 kill: falsified on any target architecture where a byte-matched linear probe matches the parametrization-matched lens within +0.05."
+    },
+    {
       "artifact_id": "lens_local_sparse_switch_and_seam_discovery",
       "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
       "empirical_runs_executed": 0,
