@@ -20,6 +20,7 @@
     "native_looper_element": "Inkling native looped-core element"
   },
   "prior_art_credits": [
+    "Callosum Technologies Ltd., Arbor I: Specialisation (Dec 16, 2026)",
     "Ludovico Comito, ludocomito/platonic-self-refinement (sha 59bc7469, MIT, Dec 14, 2026)",
     "Mariusz Kurman, mkurman/braincell-v2-2.4b-zorai (sha 8fdbcdc8, Apache-2.0)",
     "Harne, Pandya, & Nambi, Off-Policy Hindsight Distillation (arXiv:2612.08251)",
@@ -38,7 +39,8 @@
     "Tokenizer/manifold boundary perturbation seam probes (testing whether Clutch 1/X detects and routes tokenizer-seam distortion cleanly to exact VL/n-gram lookup)",
     "Per-stream concurrent dynamic feature bitmasking on one shared frozen host batch (stream 0 pure 0-bypass bystander vs concurrent streams with distinct active feature masks)",
     "Rolling telescoping MingKwai hysteresis control: Hard keys (invariant VL/schema/bystander locks, zero slack) vs Soft keys (adaptive rolling deadband [tau_off(t), tau_on(t)] preventing ON/OFF chatter) + Cangjie X on deadband oscillation or uncalibrated drift",
-    "Atomic Reversible Trainer-Element Interface: (1) s_i=0 bit-exact step-0 identity (including Lie-algebra orthogonal element R_a(s_i) = exp(tanh(s_i) * Omega_a) preserving identity on the (d - r_eff) nullspace complement for prefill-only Z_0 -> Z_ICL framing, extending Comito 59bc7469), (2) per-stream mask_i in {0,1,X}, (3) joint-stack activation gate enforcing bounded residual RMS and 0.0 bystander drift (or mutually exclusive MingKwai lanes), (4) periodic Leave-One-Out Pruning Ratchet evicting elements with <= epsilon uplift/ms"
+    "Atomic Reversible Trainer-Element Interface: (1) s_i=0 bit-exact step-0 identity (including Lie-algebra orthogonal element R_a(s_i) = exp(tanh(s_i) * Omega_a) preserving identity on the (d - r_eff) nullspace complement for prefill-only Z_0 -> Z_ICL framing, extending Comito 59bc7469), (2) per-stream mask_i in {0,1,X}, (3) joint-stack activation gate enforcing bounded residual RMS and 0.0 bystander drift (or mutually exclusive MingKwai lanes), (4) periodic Leave-One-Out Pruning Ratchet evicting elements with <= epsilon uplift/ms",
+    "Atomized Internal Counterfactual/Mirror/Parliament Stream Functionals (extending Callosum Arbor I, Dec 16, 2026): fixed-slot width-depth trade-off (B_width * D_depth <= V_slot on one captured verify graph), pre-verify X-branch pruning to smallest captured verify bucket, hardware-roofline-conditioned policy pi*(T_verify(S), mem_bw, B, L), break-even gated pipelined KV handoff, and constrained Joules/token objective"
   ],
   "hard_invariants": [
     "0.0 drift on 0-bypassed tokens vs untouched frozen host",

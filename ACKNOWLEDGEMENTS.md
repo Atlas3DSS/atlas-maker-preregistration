@@ -20,6 +20,7 @@ This pre-registration makes no claim of priority or original invention of its un
    - Vivien Cheng et al. (Stanford Hazy Research) — *Plato's Key* (2026) and [`Atlas3DSS/platos-key-swiglu-pullback`](https://github.com/Atlas3DSS/platos-key-swiglu-pullback) (Apache-2.0).
 6. **Local-Context Conditioning, Inference Optimization, & Display Physics Analogies:**
    - **Clifford Geertz** — *Thick Description: Toward an Interpretive Theory of Culture* (*The Interpretation of Cultures*, 1973), motivating local contextual fiber conditioning $c = (t_{\text{epoch}}, g_{\text{geo}}, s_{\text{soc}})$ over thin global abstraction.
+   - **Callosum Technologies Ltd.** — [*Arbor I: Specialisation*](https://www.callosum.com/blog/arbor-specialisation) (Dec 16, 2026): fixed-slot wide-tree vs deep-chain allocation on one captured verify graph, pre-verify branch pruning to minimum captured verify buckets, hardware-roofline-conditioned verify-knee policies ($T_{\text{verify}}(S)$), producer-side reshaped layer-group pipelined KV handoff, and constrained per-kW/Joule resource optimization.
    - LangChain Labs `raven-1` technical report (Dec 16, 2026) — asymmetric MoE top-$k$ prefill vs query routing and structured JSONPath evidence schemas.
    - Computational display physics — CRT multi-pass interlaced refresh, Mini-LED coarse backlight zone point-spread-function (PSF) condensation, LCD shutter gain compensation, halo/bloom suppression, and Floyd–Steinberg error diffusion.
 7. **Open-Weight Base Models (Apache-2.0):**

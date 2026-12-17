@@ -52,6 +52,18 @@
       "pvft_or_kill_criterion": "PREREG-02: 0.0 bystander drift + beat always-OFF, always-ON, static hysteresis, LoRA, VL+n-gram alone, and zero-weight scalar gates on batched accuracy-per-ms."
     },
     {
+      "artifact_id": "collar_arbor_atomized_internal_stream_budget_functionals",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Five atomized internal counterfactual/mirror/parliament stream functionals (adapted from Callosum Arbor I, Dec 16, 2026): B_width*D_depth<=V_slot single-graph allocator, pre-verify X-branch pruning to min captured bucket, hardware-roofline policy pi*(hw,B,L), break-even gated layer-group KV handoff, and hard-floor Joules/token objective",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://www.callosum.com/blog/arbor-specialisation",
+      "revision_pin": "2026-12-16",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-02: kill if short fixed chain or static per-stream budget achieves >= accuracy per Joule and per batched wall-ms across B in {1,2,4,8,16} (per Arbor's own 2-4 request fixed-chain flip)."
+    },
+    {
       "artifact_id": "collar_local_safety_and_norm_guards",
       "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
       "empirical_runs_executed": 0,

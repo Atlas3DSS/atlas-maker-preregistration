@@ -17,7 +17,7 @@ All mathematical primitives below extend or test published prior work:
 - **Sarthak Harne, Yash Pandya, Akshay Nambi** (*Off-Policy Hindsight Distillation*, `arXiv:2612.08251`, Dec 2026).
 - **Looped-LLM & halting literature:** *LoopUS* (May 2026), *Do Halting Heads Really Save Compute in Looped Language Models?* (Oct 2026), *Decoding Looped Transformers Better for (Almost) Free* (Oct 2026), *Rectifying Latent Dynamics inside Looped Transformers* (Nov 2026).
 - **Multi-chart manifolds, cycle consistency, Hodge theory:** **Stefan Schonsheck, Jie Chen, Rongjie Lai** (Chart Auto-Encoders, 2019); **Qixing Huang & Leonidas Guibas** (*Consistent Shape Maps via SDP*, 2013); **Xiaoye Jiang, Lek-Heng Lim, Yuan Yao, Yinyu Ye** (*HodgeRank $H^1$*, 2011).
-- **Key partitioning, abstention, local-context conditioning, display optics, asymmetric MoE:** **Lin Yutang** (`US Pat 2,613,795`); **Chu Bong-Foo** (Cangjie `X`, 1976/1982); **Clifford Geertz** (*Thick Description*, 1973); computational display local-dimming PSF / LCD shutter compensation physics; LangChain Labs `raven-1` technical report (Dec 16, 2026).
+- **Key partitioning, abstention, local-context conditioning, inference specialisation, display optics, asymmetric MoE:** **Lin Yutang** (`US Pat 2,613,795`); **Chu Bong-Foo** (Cangjie `X`, 1976/1982); **Clifford Geertz** (*Thick Description*, 1973); **Callosum Technologies Ltd.** (*Arbor I: Specialisation*, Dec 16, 2026); computational display local-dimming PSF / LCD shutter compensation physics; LangChain Labs `raven-1` technical report (Dec 16, 2026).
 - **Open-weight hosts:** Alibaba Qwen Team (`Qwen3` / `Qwen3.5` dense, Apache-2.0); Inkling native looped-core architecture.
 
 ---
@@ -166,6 +166,15 @@ For a shared frozen host $F_0$ serving concurrent batch $\mathcal{B} = \{1, \dot
 5. **Joint-Stack RMS Collar & Leave-One-Out (LOO) Pruning Ratchet:**
    $$\max_{l} \frac{\|h_l^{\text{joint}}\|_2}{\|h_l^{\text{base}}\|_2} \le \gamma_{\max}, \qquad U_{\text{batched}}(\mathcal{E}) = \frac{\operatorname{Acc}(\mathcal{B})}{\mathbb{E}\big[\max_{b \in \mathcal{B}} T_b\big]}$$
    Evict $E_i$ iff $U_{\text{batched}}(\mathcal{E}) - U_{\text{batched}}(\mathcal{E} \setminus \{E_i\}) \le \epsilon$.
+6. **Atomized Internal Stream-Budget Functionals (Counterfactual / Mirror / Parliament Management; adapted from Callosum *Arbor I*, Dec 16, 2026):**
+   - **Fixed-Slot Width–Depth Allocator (Single Captured Verify Graph):**
+     $$B_{\text{width}}(t) \cdot D_{\text{depth}}(t) \le V_{\text{slot}}$$
+     Allocating $V_{\text{slot}}$ to wide shallow counterfactual/mirror trees under high uncertainty/curl vs narrow deep rollouts under basin consensus.
+   - **Pre-Verify `X`-Pruning to Minimum Captured Bucket:**
+     $$S_{\text{active}}(t) = \sum_{b \in \mathcal{B}} \mathbb{I}[m_{b, \cdot} \ne X]\, s_b(t), \qquad S_{\text{bucket}}(t) = \min\{S \in \mathcal{S}_{\text{captured}} : S \ge S_{\text{active}}(t)\}$$
+   - **Hardware-Roofline Policy Functional & Break-Even Handoff Gate:**
+     $$\pi^\star = \arg\max_{\pi \in \Pi_{\text{feasible}}(\mathcal{I}_{\text{hard}})} \frac{\operatorname{Acc}(\pi)}{\mathbb{E}[J_{\text{tok}}(\pi;\,\text{hw}, B, L)]}, \qquad \text{handoff}_{\text{KV}} = 1 \iff \Delta T_{\text{exposed}}(\text{link}, L) < \Delta T_{\text{decode\_saved}}(\text{hw}, L_{\text{out}})$$
+     **Kill:** Falsified if a short fixed chain or static per-stream budget achieves $\ge$ accuracy per Joule and per batched wall-ms across multi-stream loads ($B \in \{1, 2, 4, 8, 16\}$).
 
 ---
 
