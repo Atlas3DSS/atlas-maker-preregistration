@@ -64,6 +64,18 @@
       "pvft_or_kill_criterion": "PREREG-02: kill if short fixed chain or static per-stream budget achieves >= accuracy per Joule and per batched wall-ms across B in {1,2,4,8,16} (per Arbor's own 2-4 request fixed-chain flip)."
     },
     {
+      "artifact_id": "collar_weird_silicon_nvdec_bframe_and_lop3_lut_targets",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Alternative-silicon execution targets adapted from alesha-pro/weird-silicon (sha 063d4e43, MIT): (a) 01-silicon-bframe zero-residual ITU-T H.264 B-frames executing 8-bit 2D spatial stencils / Clip1_Y pool-cleaner ops on idle NVDEC silicon (SM=0%) concurrently with 100% SM LLM/DiT load; (b) 03-lop3-net 0-VRAM L1-I-cache SASS LOP3.LUT compiled 0/1/X Clutch / Early-Abort X gates",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/alesha-pro/weird-silicon",
+      "revision_pin": "063d4e43b0018a066648b13bc0c42a55a02f220c",
+      "license": "MIT",
+      "pvft_or_kill_criterion": "PREREG-05 & PREREG-02: kill NVDEC offload if end-to-end I_PCM + NVDEC wall-ms/Joules loses to a 1-block Triton/CUDA SM stencil under concurrent 100% SM load; kill LOP3.LUT gate if register-only fused FP16/INT8 dot-product ties wall-ms/Joules."
+    },
+    {
       "artifact_id": "collar_local_safety_and_norm_guards",
       "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
       "empirical_runs_executed": 0,

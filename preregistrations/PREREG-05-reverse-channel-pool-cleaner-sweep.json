@@ -15,6 +15,7 @@
     "PREREG-02 (reversible 0/1/X host clutch + RMS collar + Lie-algebra SO(d) element)"
   ],
   "prior_art_credits": [
+    "alesha-pro, weird-silicon 01-silicon-bframe (sha 063d4e43, MIT, Dec 16, 2026: ITU-T H.264 weighted bi-prediction zero-residual 2D stencils executing on idle NVDEC ASIC silicon at SM=0% with bit-exact 0/25.95M pixel cross-silicon determinism)",
     "Edwin Land & John McCann (1971, Retinex / Neumann Poisson PDE albedo-shading separation); Robert T. Frankot & Rama Chellappa (1988, zero-curl normal-to-height integrability); F. R. Helmert (1880), N. A. Tissot (1881), B. Eckmann (1944), J. Hansen & R. Ghrist (2019)",
     "DiffDoctor, IntrinsicDiffusion, Difix / GSFixer / GSFix3D, CURE (Concept Unlearning via Orthogonal Representation Editing), UCE (Unified Concept Editing), and SAeUron / DiT SAE steering (2024-2026 — documenting in-step sampler breakdown, uncoupled G-buffer drift, multi-turn VAE encode-decode drift, and SVD/SAE collateral bleaching)",
     "Harry Barrow & Jay Tenenbaum (1978, Intrinsic Images)",
@@ -32,7 +33,8 @@
         "Combinatorial HodgeRank H^1 curl ||f_curl||_W > tau_H1 (multi-view / temporal frame contradiction)",
         "Mini-LED halo H_halo = B_hat * (1 - 1_{supp(I)}) > tau_halo and cycle residual e_cyc = ||x - F^{-1}(F(x))|| > tau_cyc",
         "Cross-channel bleed Cov(grad rho, grad S) > tau_bleed (residual lighting baked into albedo or texture baked into depth)"
-      ]
+      ],
+      "idle_nvdec_coprocessor_arm": "Test compiling Stage-1 8-bit 2D spatial stencil / Clip1_Y min-max pool-cleaner sweeps (gradients, discrete curl, PSF halo, Jacobi Retinex/Poisson sweeps, tile denoising) into zero-residual ITU-T H.264 B-frames running on idle NVDEC ASIC silicon (SM=0%, DEC=100%, adapted from alesha-pro/weird-silicon 01-silicon-bframe sha 063d4e43) concurrently with 100% SM LLM/DiT load. Hard S=0 kill: meter end-to-end wall-ms + Joules including I_PCM framing & NVDEC handoff vs a 1-block Triton/CUDA SM stencil; kill NVDEC offload if it loses on concurrent SM throughput or Joules/frame."
     },
     "stage_2_rapid_extant_map_matcher": {
       "operator": "Single closed-form SVD (0 backprop) against extant verified map library: min_{R in O(d), t} ||(H_new - 1 t^T) R - H_extant||_F^2 + skew tax Delta_skew = r_Ridge - r_Stiefel",
