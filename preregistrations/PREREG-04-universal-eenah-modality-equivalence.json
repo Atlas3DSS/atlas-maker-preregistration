@@ -11,6 +11,7 @@
   "default_prior": "S=0_ASSUME_CRAP",
   "audience": "agents_and_centaurs_only",
   "prior_art_credits": [
+    "Groger et al. (EPFL, 2026, Aristotelian Representation Hypothesis: null-calibrated local neighborhood vs global spectral failure); Mohamed El Banani et al. (CVPR 2024, Probing the 3D Awareness of Visual Foundation Models: DINOv2/Diffusion vs CLIP 3D gap); Jabberwocky cross-LLM alignment drop literature (2024-2026)",
     "Harry Barrow & Jay Tenenbaum (1978, Intrinsic Images); Robert T. Frankot & Rama Chellappa (1988, height-normal zero-curl integrability); ETH Zurich Marigold (prs-eth); EnVision Research Lotus/Lotus-2 (Apache-2.0); Depth Anything V2 (Apache-2.0); RGB<->X / NVIDIA DiffusionRenderer (prior-art reference)",
     "Dan-E. Nilsson & Susanne Pelger (eye evolution stages); Gaspar Jekely / Detlev Arendt EMBL (Platynereis dumerilii two-cell dyad eye); Greg Gavelis / Brian Leander UBC (Warnowiid dinoflagellate ocelloid); Albert Rose (1948, Rose criterion / Poisson shot-noise contrast floor C_min = k/sqrt(N))",
     "Mark Y. Liberman & Lynn A. Streeter, Use of nonsense-syllable mimicry in the study of prosodic phenomena (1978)",
@@ -84,7 +85,7 @@
   ],
   "kill_conditions": [
     "KILL_UNIVERSAL_ALL_MODALITIES: Universal claim ('for ALL modalities') is FALSIFIED (NO) if even ONE modality cleanly adjudicates NO (ci_hi < 0.25 with passing positive control).",
-    "STRATIFIED_SEAM_RESULT: Partition modalities honestly into surviving rigid O(d) constant-carrier basins (expected continuous physical channels) vs fracturing seams (testing the continuous-vs-discrete modality boundary on text/code)."
+    "STRATIFIED_SEAM_RESULT: Partition modalities honestly into surviving rigid O(d) constant-carrier basins (expected continuous physical channels) vs fracturing seams — explicitly isolating BOTH (a) the continuous-vs-discrete modality seam (expected Jabberwocky text drop per 2024-2026 literature) AND (b) the training-objective seam in image (SSL/generative DINOv2/Diffusion/ConvNeXt vs text-contrastive CLIP per El Banani et al., CVPR 2024)."
   ],
   "adjudication_rule": "Symmetric 99% cluster-bootstrap CI exclusion around tau = 0.25 with Holm-Bonferroni correction across pairs and modalities; straddling CIs adjudicate strictly as NOT_KNOWABLE."
 }
