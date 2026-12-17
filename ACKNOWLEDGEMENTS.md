@@ -13,7 +13,8 @@ This pre-registration makes no claim of priority or original invention of its un
    - Stefan Schonsheck, Jie Chen, and Rongjie Lai — *Chart Auto-Encoders for Manifold Structured Data* (2019) and subsequent Variational Atlas Autoencoder / multi-chart neural parameterization literature.
    - Qixing Huang and Leonidas Guibas — *Consistent Shape Maps via Semidefinite Programming* (2013) — cycle consistency (`g_CA g_BC g_AB ~ I`).
    - Xiaoye Jiang, Lek-Heng Lim, Yuan Yao, and Yinyu Ye — *Statistical Ranking and Combinatorial Hodge Theory* (*Mathematical Programming*, 2011) — HodgeRank $H^1$ curl decomposition.
-5. **Symbolic Indexing, Abstention, and Cross-Model Geometry:**
+5. **Symbolic Indexing, Abstention, and Cross-Model / Same-Model Geometry:**
+   - **Ludovico Comito** — [`ludocomito/platonic-self-refinement`](https://github.com/ludocomito/platonic-self-refinement) (`sha=59bc7469980e07569a6d5a0850a279d05e2f76a2`, MIT, Dec 14, 2026; blog `https://ludocomito.dev/blog/platonic-self-refinement/`): closed-form single-SVD `Z_0 -> Z_ICL` orthogonal Procrustes rotation patched on the final prefill token (`only_first_pass=True`), downstream MLP vs Attention readout localization (`94.31%` vs `4.95%`), and transparent public cross-dataset PopQA/TriviaQA collateral-damage reporting.
    - Lin Yutang — MingKwai Chinese Typewriter (`US Pat 2,613,795`, hard/soft key-tray decomposition).
    - Chu Bong-Foo — Cangjie input method (`X` abstention key, 1976/1982).
    - Vivien Cheng et al. (Stanford Hazy Research) — *Plato's Key* (2026) and [`Atlas3DSS/platos-key-swiglu-pullback`](https://github.com/Atlas3DSS/platos-key-swiglu-pullback) (Apache-2.0).

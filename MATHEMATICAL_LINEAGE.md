@@ -9,7 +9,7 @@ CERTIFIES_ZERO_UNKNOWNS: false
 
 ## 0. Credit First (Always First)
 
-We first thank **Vivien Cheng, Jerry Liu, Morris Yau, and Chris Ré** (Stanford Hazy Research, *Plato's Key*, 2026-11-25; *MLPs are Hebbians*, 2026-07-22), **Mark Y. Liberman and Lynn A. Streeter** (1978), `areu01or00/qwen-tts-neuron-mapping` (2026), **Amil Dravid et al.** (Rosetta Neurons, ICCV 2023 / NeurIPS 2026), **Mariusz Kurman** (`mkurman/braincell-v2-2.4b-zorai`, `sha=8fdbcdc8`, Apache-2.0), **Sarthak Harne, Yash Pandya, and Akshay Nambi** (`arXiv:2612.08251`), the authors of *LoopUS* (May 2026), *Do Halting Heads Really Save Compute in Looped Language Models?* (Oct 2026), *Decoding Looped Transformers Better for (Almost) Free* (Oct 2026), and *Rectifying Latent Dynamics inside Looped Transformers* (Nov 2026), **Stefan Schonsheck, Jie Chen, and Rongjie Lai** (Chart Auto-Encoders, 2019), **Qixing Huang and Leonidas Guibas** (2013), **Xiaoye Jiang, Lek-Heng Lim, Yuan Yao, and Yinyu Ye** (HodgeRank $H^1$, 2011), **Lin Yutang** (`US Pat 2,613,795`), and **Chu Bong-Foo** (Cangjie `X`, 1976/1982).
+We first thank **Vivien Cheng, Jerry Liu, Morris Yau, and Chris Ré** (Stanford Hazy Research, *Plato's Key*, 2026-11-25; *MLPs are Hebbians*, 2026-07-22), **Ludovico Comito** (`ludocomito/platonic-self-refinement`, `sha=59bc7469`, MIT, Dec 14, 2026), **Mark Y. Liberman and Lynn A. Streeter** (1978), `areu01or00/qwen-tts-neuron-mapping` (2026), **Amil Dravid et al.** (Rosetta Neurons, ICCV 2023 / NeurIPS 2026), **Mariusz Kurman** (`mkurman/braincell-v2-2.4b-zorai`, `sha=8fdbcdc8`, Apache-2.0), **Sarthak Harne, Yash Pandya, and Akshay Nambi** (`arXiv:2612.08251`), the authors of *LoopUS* (May 2026), *Do Halting Heads Really Save Compute in Looped Language Models?* (Oct 2026), *Decoding Looped Transformers Better for (Almost) Free* (Oct 2026), and *Rectifying Latent Dynamics inside Looped Transformers* (Nov 2026), **Stefan Schonsheck, Jie Chen, and Rongjie Lai** (Chart Auto-Encoders, 2019), **Qixing Huang and Leonidas Guibas** (2013), **Xiaoye Jiang, Lek-Heng Lim, Yuan Yao, and Yinyu Ye** (HodgeRank $H^1$, 2011), **Lin Yutang** (`US Pat 2,613,795`), **Chu Bong-Foo** (Cangjie `X`, 1976/1982), and **Clifford Geertz** (*Thick Description*, 1973).
 
 ---
 
@@ -65,6 +65,14 @@ Published measurements:
 - `FAILED` (`Exp 03` v2 Arm A dense write, `3,453,632 B`): `18.18x` `down_proj` spike, `3.45x` audio RMS, `0.1360` Edit400 WER, `+7.80 s` duration runaway.
 - `FAILED` (`Exp 03` v2 Arm C gate, `61,448 B` FP16 write heads): cut Edit400 WER `15.4x` to `0.0089` (`0.973x` RMS, `+0.20 s`, `4/5` native directions) yet failed the pre-registered `4/5` gate at `3/5` (`Whispering` stayed `87.5%` pYIN voiced).
 - `FAILED` (zero-backprop text write): `0/15` cells cleared `0.015` nats.
+
+### 1.4 Independent External Convergence & Seam Break: Same-Model `Z_0 -> Z_ICL` Procrustes (`ludocomito/platonic-self-refinement`, `sha=59bc7469`, MIT)
+
+Fitting closed-form Procrustes $R = U V^\top$ on paired final-token hidden states $(Z_0, Z_{\text{ICL}})$ at one mid-late layer (`L17/L18`, `only_first_pass=True`, zero gradient steps):
+- `VERIFIED_REPRODUCIBLE` (in-basin CounterFact 4-fold unseen-relation/subject, cached JSONs): `Qwen2.5-7B` `16.2% -> 36.8%`, `OLMo-2-7B` `19.9% -> 39.3%`, `Falcon3-7B` `15.5% -> 28.3%`; freezing downstream MLPs (`L19–L27`) destroys `94.31%` of gain (`384/416` rescued broken) vs `4.95%` for Attention (`report_mcircuit.json`), independently corroborating downstream MLP readout geometry.
+- `FAILED` (cross-dataset OOD & unconditional patching, `report_mcross.json` / `report_molmo_popqa.json`): `OLMo-2-7B` PopQA drops `25.7% -> 23.0%` (`36` rescued vs `63` broken = `24.51%` collateral damage; `pca256` drops to `20.0%`, `34.63%` collateral); `Qwen2.5-7B` TriviaQA L18 drops `47.1% -> 46.3%` (`115` rescued vs `123` broken = `26.11%` collateral; L20 `40.6%`, `35.03%` collateral); `Qwen2.5-7B-Instruct` chat TriviaQA L18 drops `53.9% -> 52.1%` (`8.72%` collateral). Additionally, `rotation.py:114` (`R = U[:, :r_eff] @ Vh[:r_eff, :]`) zeros out the $(d - r_{\text{eff}})$ nullspace complement when $N < d$ instead of preserving $I_{d - r_{\text{eff}}}$.
+
+This directly motivates `PREREG-02`'s **Lie-algebra identity-complement element** $R_a(s_i) = \exp(\tanh(s_i)\Omega_a) \in SO(d)$ gated by a `0/1/X` clutch to block OOD `R -> W` collateral damage.
 
 ---
 

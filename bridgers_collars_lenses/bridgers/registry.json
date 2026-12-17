@@ -27,6 +27,42 @@
       "pvft_or_kill_criterion": "PVFT: platos-key-swiglu-pullback Stage 0 v4 & HF derived keys."
     },
     {
+      "artifact_id": "bridger_comito_same_model_icl_procrustes_inbasin",
+      "epistemic_status": "VERIFIED_REPRODUCIBLE",
+      "empirical_runs_executed": 1,
+      "math_object": "Closed-form single-SVD Z_0 -> Z_ICL Procrustes patched on final prefill token (only_first_pass=True, L17/L18): CounterFact 4-fold unseen-relation Qwen2.5-7B 16.2%->36.8%, OLMo-2-7B 19.9%->39.3%, Falcon3-7B 15.5%->28.3%; downstream MLP ablation destroys 94.31% vs 4.95% Attention",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/ludocomito/platonic-self-refinement",
+      "revision_pin": "59bc7469980e07569a6d5a0850a279d05e2f76a2",
+      "license": "MIT",
+      "pvft_or_kill_criterion": "PVFT: pytest && python figures/make_figures.py on cached runs/report_maudit.json & runs/report_mcircuit.json."
+    },
+    {
+      "artifact_id": "bridger_comito_unconditional_ood_crossdataset_collateral",
+      "epistemic_status": "FAILED",
+      "empirical_runs_executed": 1,
+      "math_object": "Unconditional global Z_0 -> Z_ICL Procrustes applied cross-dataset OOD + rank-truncated nullspace zeroing (rotation.py:114 when N < d): OLMo-2 PopQA 25.7%->23.0% (24.51% collateral), Qwen2.5-7B TriviaQA 47.1%->46.3% (26.11% collateral; L20 40.6% / 35.03%), Qwen2.5-7B-Instruct chat TriviaQA 53.9%->52.1% (8.72% collateral)",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/ludocomito/platonic-self-refinement",
+      "revision_pin": "59bc7469980e07569a6d5a0850a279d05e2f76a2",
+      "license": "MIT",
+      "pvft_or_kill_criterion": "Public runs/report_mcross.json & runs/report_molmo_popqa.json (sha 59bc7469)."
+    },
+    {
+      "artifact_id": "bridger_lie_algebra_identity_complement_clutched_procrustes",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Chart-local prefill-only Lie-algebra orthogonal element R_a(s_i) = exp(tanh(s_i) * Omega_a) preserving exact I_{d-r_eff} on nullspace complement, gated by PREREG-02 0/1/X clutch to suppress OOD R->W collateral damage",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": null,
+      "revision_pin": null,
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-02: must strictly beat always-ON Comito rotation, 1D mean-shift, Ridge, and untouched base on OOD PopQA/TriviaQA net accuracy and R->W collateral damage."
+    },
+    {
       "artifact_id": "bridger_arm_a_dense_linear_write_pushforward",
       "epistemic_status": "FAILED",
       "empirical_runs_executed": 1,

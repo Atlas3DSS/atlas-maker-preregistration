@@ -12,7 +12,7 @@ INTERPRETIVE_SEMANTICS: NONE (formal objects, operators, invariants, and conditi
 ## 0. Prior Art and Credits (Always First)
 
 All mathematical primitives below extend or test published prior work:
-- **Vivien Cheng, Jerry Liu, Morris Yau, Chris Ré** (*Plato's Key*, Stanford Hazy Research, 2026-11-25; *MLPs are Hebbians*, 2026-07-22); `areu01or00/qwen-tts-neuron-mapping` (2026); **Mark Y. Liberman & Lynn A. Streeter** (1978); **Amil Dravid et al.** (Rosetta Neurons, ICCV 2023 / NeurIPS 2026); `Atlas3DSS/platos-key-swiglu-pullback` (Apache-2.0); `Atlas3D/platos-flashlight-speech-stage0-keys` (Apache-2.0).
+- **Vivien Cheng, Jerry Liu, Morris Yau, Chris Ré** (*Plato's Key*, Stanford Hazy Research, 2026-11-25; *MLPs are Hebbians*, 2026-07-22); **Ludovico Comito** (`ludocomito/platonic-self-refinement`, `sha=59bc7469`, MIT, Dec 14, 2026); `areu01or00/qwen-tts-neuron-mapping` (2026); **Mark Y. Liberman & Lynn A. Streeter** (1978); **Amil Dravid et al.** (Rosetta Neurons, ICCV 2023 / NeurIPS 2026); `Atlas3DSS/platos-key-swiglu-pullback` (Apache-2.0); `Atlas3D/platos-flashlight-speech-stage0-keys` (Apache-2.0).
 - **Mariusz Kurman** (`mkurman/braincell-v2-2.4b-zorai`, `sha=8fdbcdc890e505cdb2fe8eb3c21048cfffa1b94f`, Apache-2.0).
 - **Sarthak Harne, Yash Pandya, Akshay Nambi** (*Off-Policy Hindsight Distillation*, `arXiv:2612.08251`, Dec 2026).
 - **Looped-LLM & halting literature:** *LoopUS* (May 2026), *Do Halting Heads Really Save Compute in Looped Language Models?* (Oct 2026), *Decoding Looped Transformers Better for (Almost) Free* (Oct 2026), *Rectifying Latent Dynamics inside Looped Transformers* (Nov 2026).
@@ -151,8 +151,11 @@ Every candidate state from $\Phi_\theta$ passes through four zero-weight determi
 
 For a shared frozen host $F_0$ serving concurrent batch $\mathcal{B} = \{1, \dots, B\}$ with atomic elements $\{E_i\}_{i=1}^M$:
 
-1. **Step-0 Identity & Masked Residual Update:**
+1. **Step-0 Identity & Masked Residual Update (Additive & Lie-Algebra Orthogonal Elements):**
    $$s_i(0) = 0 \implies \tanh(s_i(0)) = 0, \qquad h_b^{(k+1)} = h_b^{(k)} + \sum_{i=1}^M \mathbb{I}[m_{b,i} = 1]\,\tanh(s_i)\,\Delta_i(h_b^{(k)})$$
+   For a zero-gradient closed-form prefill-only same-model rotation element $E_{\text{proc}}$ (`only_first_pass=True`, extending Comito `59bc7469`), preserve the $(d - r_{\text{eff}})$ orthogonal complement at **exact identity** (avoiding rank-truncated nullspace zeroing when $N < d$) via Lie-algebra interpolation on $\mathfrak{so}(d)$ ($\Omega^\top = -\Omega$):
+   $$R_a(s_i) = \exp\!\big(\tanh(s_i)\,\Omega_a\big) \in SO(d), \qquad s_i = 0 \implies R_a(0) = I_d, \qquad \hat{h}_b = \mu_{\text{tgt},a} + \big(h_b - \mu_{\text{src},a}\big) R_a(s_i)^\top$$
+   applied **only** on streams/prompts with $m_{b,\text{proc}} = 1$ (leaving framed/OOD prompts at $m_{b,\text{proc}} = 0$ to bound `R -> W` collateral damage).
 2. **Bystander Bit-Exactness Invariant:**
    $$\forall b_0 \in \mathcal{B}:\quad m_{b_0, \cdot} = \mathbf{0} \implies \operatorname{tok}(b_0 \mid \mathcal{B}) \equiv \operatorname{tok}(b_0 \mid \{b_0\})$$
 3. **Contraction Gate (Loop Brake):**
