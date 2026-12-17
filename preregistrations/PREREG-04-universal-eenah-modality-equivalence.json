@@ -1,0 +1,87 @@
+{
+  "schema_version": "atlas-prereg/v1",
+  "prereg_id": "PREREG-04",
+  "title": "Universal Constant-Carrier (eenah) Modality Equivalence & Continuous-vs-Discrete Seam Falsification",
+  "created_utc": "2026-12-17T04:14:00Z",
+  "status": "PREREGISTERED_UNRUN",
+  "empirical_runs_executed": 0,
+  "claims_priority_or_first": false,
+  "claims_implementation_complete": false,
+  "certifies_zero_unknowns": false,
+  "default_prior": "S=0_ASSUME_CRAP",
+  "audience": "agents_and_centaurs_only",
+  "prior_art_credits": [
+    "Mark Y. Liberman & Lynn A. Streeter, Use of nonsense-syllable mimicry in the study of prosodic phenomena (1978)",
+    "Vivien Cheng, Jerry Liu, Morris Yau, & Chris Re, Plato's Key (Stanford Hazy Research, 2026-11-25)",
+    "Bo Dai, Na Li, & Dale Schuurmans, Spectral Ghost in Representation Learning (STACX Lab, Dec 2026)",
+    "Atlas3DSS/platos-key-swiglu-pullback (Stage 0 v4, Apache-2.0) & Atlas3D/platos-flashlight-speech-stage0-keys (Apache-2.0)"
+  ],
+  "core_operator": "x(w, p) = f_symbol(w) + f_mod(p) + eta(w, p); fix discrete/semantic carrier w = w_0 so Var_p(f_symbol(w_0)) == 0, sweep continuous/structural modulation p, fit FIT-only ambient rigid O(d) Procrustes across >= 3 independent pure-OSI model families, test zero-shot on unseen carrier w', and confirm collapse on physical signal-zero singularity control p_null.",
+  "modality_protocols": [
+    {
+      "modality": "audio_speech",
+      "baseline_status": "VERIFIED_REPRODUCIBLE_ANCHOR",
+      "constant_carrier_w0": "eenah, baba, mama, googoo (Var(Qwen3.5-4B) == 0.00e+00)",
+      "modulation_p": "F0 pitch contour, loudness, duration",
+      "unseen_carrier_w_prime": "zohzoh",
+      "singularity_control_p_null": "shfsh (voiceless F0 = 0)",
+      "model_families_ge_3": ["Whisper", "WavLM", "Qwen3-TTS-Tokenizer-12Hz"]
+    },
+    {
+      "modality": "image",
+      "baseline_status": "PREREGISTERED_UNRUN",
+      "constant_carrier_w0": "Fixed procedural neutral nonsense glyph/blob w_0 (semantic/label Var == 0)",
+      "modulation_p": "Continuous illumination elevation/azimuth, contrast ramp, defocus blur, or scale contour",
+      "unseen_carrier_w_prime": "Disjoint procedural nonsense glyph w'",
+      "singularity_control_p_null": "Uniform zero-contrast grey or phase-scrambled white noise",
+      "model_families_ge_3": ["DINOv2 (SSL ViT)", "OpenCLIP / SigLIP (contrastive)", "ConvNeXt (CNN)"]
+    },
+    {
+      "modality": "video",
+      "baseline_status": "PREREGISTERED_UNRUN",
+      "constant_carrier_w0": "Fixed neutral nonsense shape w_0 (zero semantic object/action change)",
+      "modulation_p": "Pure kinematic trajectory (velocity, acceleration, rhythmic oscillation curve)",
+      "unseen_carrier_w_prime": "Disjoint neutral nonsense shape w' under identical kinematics",
+      "singularity_control_p_null": "Static frozen frame (dx/dt == 0) or temporally shuffled null",
+      "model_families_ge_3": ["V-JEPA", "VideoMAE", "Qwen-VL video encoder"]
+    },
+    {
+      "modality": "geometry_3d_spatial",
+      "baseline_status": "PREREGISTERED_UNRUN",
+      "constant_carrier_w0": "Fixed neutral genus-0 procedural blob w_0",
+      "modulation_p": "Smooth intrinsic/extrinsic curvature bend/twist/taper contour (SE(3)-matched)",
+      "unseen_carrier_w_prime": "Disjoint neutral base primitive w' under identical deformation contour",
+      "singularity_control_p_null": "Zero-deformation identity or isotropic Gaussian point cloud",
+      "model_families_ge_3": ["PointTransformer / PointNet++", "Mesh/Graph encoder", "Multi-view ViT / Triplane"]
+    },
+    {
+      "modality": "text",
+      "baseline_status": "PREREGISTERED_UNRUN",
+      "constant_carrier_w0": "Constant Jabberwocky nonce stems ('the blick vorped the dax'; lexical Var == 0)",
+      "modulation_p": "Pure structural cadence (clause nesting depth, punctuation rhythm, scope meter)",
+      "unseen_carrier_w_prime": "Disjoint nonce lexicon ('the glorp fent the zib')",
+      "singularity_control_p_null": "Flat unstructured nonce unigram shuffle (structural cadence == 0)",
+      "model_families_ge_3": ["Qwen3.5 dense", "OLMo-2 / SmolLM2", "Granite / Llama-3 (distinct tokenizers)"]
+    },
+    {
+      "modality": "code_symbolic_math",
+      "baseline_status": "PREREGISTERED_UNRUN",
+      "constant_carrier_w0": "Alpha-renamed meaningless identifiers (v0, v1, f_a; semantic ID Var == 0)",
+      "modulation_p": "Control-flow / dataflow graph modulation (loop nesting, branch/carry depth)",
+      "unseen_carrier_w_prime": "Disjoint alpha-ID alphabet + AST-isomorphic syntax skin",
+      "singularity_control_p_null": "No-op / dead-code constant identity chain (dataflow == 0)",
+      "model_families_ge_3": ["Qwen2.5-Coder", "StarCoder2", "DeepSeek-Coder"]
+    }
+  ],
+  "four_gate_pvf_rule_per_modality": [
+    "G1_ZERO_SYMBOL: Frozen semantic/lexical oracle variance across p on w_0 is 0.00 (or chance AUROC in [0.45, 0.55]).",
+    "G2_RIGID_OOD_UNSEEN_CARRIER: FIT-only centering/scaling (||Q^T Q - I||_F <= 1e-12); all 3 cross-family pairs on unseen w' clear ambient rigid r_F >= 0.25 with Holm p < 0.01, symmetric 99% cluster-bootstrap ci_lo >= 0.25, and skew tax Delta_skew = r_Ridge - r_Stiefel <= 0.05.",
+    "G3_SINGULARITY_COLLAPSE: On p_null, alignment drops strictly (99% CI on r_F(w') - r_F(p_null) > 0) and p_null fails G2.",
+    "G4_NULL_AND_SHORTCUT_IMMUNITY: Actual-dimension zero-signal + substantive isotropic-signal boundary-null Monte Carlo FPR@0.01 <= 0.025, and zero-model surface/pixel/BPE-length classifiers cannot trivially spoof p alignment."
+  ],
+  "kill_conditions": [
+    "KILL_UNIVERSAL_ALL_MODALITIES: Universal claim ('for ALL modalities') is FALSIFIED (NO) if even ONE modality cleanly adjudicates NO (ci_hi < 0.25 with passing positive control).",
+    "STRATIFIED_SEAM_RESULT: Partition modalities honestly into surviving rigid O(d) constant-carrier basins (expected continuous physical channels) vs fracturing seams (testing the continuous-vs-discrete modality boundary on text/code)."
+  ],
+  "adjudication_rule": "Symmetric 99% cluster-bootstrap CI exclusion around tau = 0.25 with Holm-Bonferroni correction across pairs and modalities; straddling CIs adjudicate strictly as NOT_KNOWABLE."
+}

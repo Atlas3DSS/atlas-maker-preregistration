@@ -43,6 +43,7 @@ See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
 | [`preregistrations/PREREG-01`](preregistrations/PREREG-01-small-dense-parliamentarian-and-early-abort.json) | Small-Dense Qwen + Inkling Parliamentarian Uplift & Mirror-Twin Early-Abort `X` Head. | `PREREGISTERED_UNRUN` |
 | [`preregistrations/PREREG-02`](preregistrations/PREREG-02-reversible-host-clutch-and-atomic-trainer.json) | Reversible `0/1/X` Frozen-Host Clutch, VL/n-gram Factorial, Concurrent Bitmasking, Rolling Telescoping Hysteresis, & Atomic Trainer-Element Interface. | `PREREGISTERED_UNRUN` |
 | [`preregistrations/PREREG-03`](preregistrations/PREREG-03-atlas-maker-dual-airlock-specialist.json) | Atlas-Maker Dual-Airlock Bidirectional Flat$\leftrightarrow$Projected Specialist + Long-Context 1-Hop Factorization. | `PREREGISTERED_UNRUN` |
+| [`preregistrations/PREREG-04`](preregistrations/PREREG-04-universal-eenah-modality-equivalence.json) | Universal Constant-Carrier (`eenah`) Modality Equivalence & Continuous-vs-Discrete Seam Falsification (`audio_speech`, `image`, `video`, `geometry_3d_spatial`, `text`, `code_symbolic_math`). | `PREREGISTERED_UNRUN` |
 
 ---
 
