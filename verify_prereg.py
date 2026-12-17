@@ -104,10 +104,10 @@ def main() -> int:
     if lic.is_file() and _sha256_file(lic) != APACHE_2_SHA256:
         errors.append(f"LICENSE sha256 mismatch: {_sha256_file(lic)} != {APACHE_2_SHA256}")
 
-    # Validate PREREG-01..04
+    # Validate PREREG-01..05
     prereg_files = sorted(PREREG_DIR.glob("PREREG-*.json"))
-    if len(prereg_files) != 4:
-        errors.append(f"Expected 4 PREREG-*.json files, found {len(prereg_files)}")
+    if len(prereg_files) != 5:
+        errors.append(f"Expected 5 PREREG-*.json files, found {len(prereg_files)}")
 
     for pf in prereg_files:
         try:

@@ -1,0 +1,53 @@
+{
+  "schema_version": "atlas-prereg/v1",
+  "prereg_id": "PREREG-05",
+  "title": "Reverse Multi-Channel Deterministic Pool-Cleaner Sweep, Rapid Extant-Map Matcher, and Bounded Diffusion-Channel Surgery",
+  "created_utc": "2026-12-17T04:23:00Z",
+  "status": "PREREGISTERED_UNRUN",
+  "empirical_runs_executed": 0,
+  "claims_priority_or_first": false,
+  "claims_implementation_complete": false,
+  "certifies_zero_unknowns": false,
+  "default_prior": "S=0_ASSUME_CRAP",
+  "audience": "agents_and_centaurs_only",
+  "depends_on": [
+    "PREREG-04 (multi-channel G-buffer & chromatic flat-map stack + LOO channel pruning)",
+    "PREREG-02 (reversible 0/1/X host clutch + RMS collar + Lie-algebra SO(d) element)"
+  ],
+  "prior_art_credits": [
+    "Harry Barrow & Jay Tenenbaum (1978, Intrinsic Images)",
+    "Robert T. Frankot & Rama Chellappa (1988, zero-curl normal-to-height integrability)",
+    "Xiaoye Jiang et al. (2011, HodgeRank H^1 curl); Qixing Huang & Leonidas Guibas (2013, cycle consistency)",
+    "ETH Zurich Marigold (prs-eth), EnVision Research Lotus/Lotus-2 (Apache-2.0), Depth Anything V2 (Apache-2.0)",
+    "Atlas3DSS/platos-key-swiglu-pullback (Exp 03 v2 write-blowup vs deterministic LPC collar, Apache-2.0)"
+  ],
+  "mechanism": {
+    "stage_1_brainless_deterministic_pool_cleaner_sweep": {
+      "learned_weights": 0,
+      "channels_swept": ["height z(x,y)", "normals n(x,y)", "albedo rho", "shading S", "roughness/metallic", "optical_flow (u,v)", "RGB/CMYK/Lab_opp"],
+      "exact_oracles": [
+        "Frankot-Chellappa curl |d_y(d_x z) - d_x(d_y z)| > tau_curl (geometric impossibility / occlusion cliff)",
+        "Combinatorial HodgeRank H^1 curl ||f_curl||_W > tau_H1 (multi-view / temporal frame contradiction)",
+        "Mini-LED halo H_halo = B_hat * (1 - 1_{supp(I)}) > tau_halo and cycle residual e_cyc = ||x - F^{-1}(F(x))|| > tau_cyc",
+        "Cross-channel bleed Cov(grad rho, grad S) > tau_bleed (residual lighting baked into albedo or texture baked into depth)"
+      ]
+    },
+    "stage_2_rapid_extant_map_matcher": {
+      "operator": "Single closed-form SVD (0 backprop) against extant verified map library: min_{R in O(d), t} ||(H_new - 1 t^T) R - H_extant||_F^2 + skew tax Delta_skew = r_Ridge - r_Stiefel",
+      "triage": {
+        "basin_match": "High rigid r_F + low Delta_skew -> reuse extant verified collar/lens immediately.",
+        "elastic_neighborhood": "Bounded Delta_skew <= tau_flex -> cheap bounded-energy Lie-algebra / low-rank adapter.",
+        "crap_or_singularity": "High curl / cycle / Delta_skew -> flag dirty mask m=1 for Stage 3 repair; leave clean tiles m=0 untouched."
+      }
+    },
+    "stage_3_bounded_repair_hierarchy": [
+      "Tier 1 (zero weights first): deterministic route-around / projection (Frankot-Chellappa zero-curl projection, deterministic de-ringing/halo cleanup, deterministic exact overlay/LPC collar).",
+      "Tier 2 (only if Tier 1 insufficient): spatial/channel-masked reversible s(0)=0 tanh(s) or Lie-algebra R_a(s)=exp(tanh(s)*Omega_a) collar applied strictly on dirty mask m=1 with 0.0 drift on clean tiles m=0 and residual RMS <= gamma_max."
+    ]
+  },
+  "kill_conditions": [
+    "KILL_NEURAL_SURGERY: If Tier-1 zero-weight deterministic pool-cleaner / post-decode projection ties or beats Tier-2 internal neural/DiT latent surgery on curl/halo/cycle reduction + human A/B visual inspection (samples/human_ab/{image,video}/), kill internal neural surgery and ship the brainless deterministic pool cleaner.",
+    "KILL_ON_CLEAN_REGRESSION: Kill any channel edit that causes nonzero drift on m=0 clean tiles, breaches residual RMS collar gamma_max, or degrades clean-region fidelity / text legibility / temporal stability."
+  ],
+  "adjudication_rule": "Symmetric 99% cluster-bootstrap CI exclusion with Holm-Bonferroni correction + blinded human visual A/B plates in samples/human_ab/{image,video}/; straddling CIs adjudicate strictly as NOT_KNOWABLE."
+}
