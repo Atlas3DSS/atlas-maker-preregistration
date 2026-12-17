@@ -17,7 +17,8 @@ This pre-registration makes no claim of priority or original invention of its un
    - Lin Yutang — MingKwai Chinese Typewriter (`US Pat 2,613,795`, hard/soft key-tray decomposition).
    - Chu Bong-Foo — Cangjie input method (`X` abstention key, 1976/1982).
    - Vivien Cheng et al. (Stanford Hazy Research) — *Plato's Key* (2026) and [`Atlas3DSS/platos-key-swiglu-pullback`](https://github.com/Atlas3DSS/platos-key-swiglu-pullback) (Apache-2.0).
-6. **Inference Optimization & Display Physics Analogies:**
+6. **Local-Context Conditioning, Inference Optimization, & Display Physics Analogies:**
+   - **Clifford Geertz** — *Thick Description: Toward an Interpretive Theory of Culture* (*The Interpretation of Cultures*, 1973), motivating local contextual fiber conditioning $c = (t_{\text{epoch}}, g_{\text{geo}}, s_{\text{soc}})$ over thin global abstraction.
    - LangChain Labs `raven-1` technical report (Dec 16, 2026) — asymmetric MoE top-$k$ prefill vs query routing and structured JSONPath evidence schemas.
    - Computational display physics — CRT multi-pass interlaced refresh, Mini-LED coarse backlight zone point-spread-function (PSF) condensation, LCD shutter gain compensation, halo/bloom suppression, and Floyd–Steinberg error diffusion.
 7. **Open-Weight Base Models (Apache-2.0):**

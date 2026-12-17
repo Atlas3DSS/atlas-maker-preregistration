@@ -17,8 +17,15 @@ All mathematical primitives below extend or test published prior work:
 - **Sarthak Harne, Yash Pandya, Akshay Nambi** (*Off-Policy Hindsight Distillation*, `arXiv:2612.08251`, Dec 2026).
 - **Looped-LLM & halting literature:** *LoopUS* (May 2026), *Do Halting Heads Really Save Compute in Looped Language Models?* (Oct 2026), *Decoding Looped Transformers Better for (Almost) Free* (Oct 2026), *Rectifying Latent Dynamics inside Looped Transformers* (Nov 2026).
 - **Multi-chart manifolds, cycle consistency, Hodge theory:** **Stefan Schonsheck, Jie Chen, Rongjie Lai** (Chart Auto-Encoders, 2019); **Qixing Huang & Leonidas Guibas** (*Consistent Shape Maps via SDP*, 2013); **Xiaoye Jiang, Lek-Heng Lim, Yuan Yao, Yinyu Ye** (*HodgeRank $H^1$*, 2011).
-- **Key partitioning, abstention, display optics, asymmetric MoE:** **Lin Yutang** (`US Pat 2,613,795`); **Chu Bong-Foo** (Cangjie `X`, 1976/1982); computational display local-dimming PSF / LCD shutter compensation physics; LangChain Labs `raven-1` technical report (Dec 16, 2026).
+- **Key partitioning, abstention, local-context conditioning, display optics, asymmetric MoE:** **Lin Yutang** (`US Pat 2,613,795`); **Chu Bong-Foo** (Cangjie `X`, 1976/1982); **Clifford Geertz** (*Thick Description*, 1973); computational display local-dimming PSF / LCD shutter compensation physics; LangChain Labs `raven-1` technical report (Dec 16, 2026).
 - **Open-weight hosts:** Alibaba Qwen Team (`Qwen3` / `Qwen3.5` dense, Apache-2.0); Inkling native looped-core architecture.
+
+---
+
+## 0.1 Core Mathematical Thesis & Falsifiable Core Hypothesis (`S = 0`)
+
+- **Core Thesis:** Cross-modal representation space is modeled as a non-stationary, context-fibered stratified mosaic $G_t(c) = (\mathcal{A}_t(c), E_t(c), T_t(c))$ over $c = (t_{\text{epoch}}, g_{\text{geo}}, s_{\text{soc}})$ (**Geertzian local-context conditioning**) containing basins, valleys, seams, ridges, bridges, sparse-degree peaks ($\deg \in \{1,2\}$), and true singularities ($\mathcal{S}_{\text{sing}}$). No global chart is stationary across all $c$, while local physical/logical/informational constraints remain binding; admissible local charts are ordered by $U_{\text{mech}}(a \mid c, \Omega) = I(X_a; Y_a \mid c, \Omega) / (\operatorname{MDL}(F_a \mid c) + \lambda_E \Delta E_{\text{fric}})$ with elastic flexibility $\Delta E_{\text{fric}} \le \delta_E$ inside bounded scope $\Omega$.
+- **Core Falsifiable Hypothesis (`empirical_runs_executed = 0`):** The dual-airlock specialist system $(\Pi_{\text{in}}, \Phi_\theta, \Pi_{\text{out}})$ with $\lambda_{\text{gen}}=0$, reversible `0/1/X` host clutches, and 1-hop long-context factorization *might* achieve strictly positive batched accuracy/seam-recall per wall-ms and per Joule over both smooth generalist baselines and zero-weight deterministic micromachine baselines ($\Phi_{\text{det},0}$ + BM25/SQLite 1-hop + scalar entropy/margin gates) under `0.0` bystander drift, $\max_l \|h_l^{\text{joint}}\|_2 / \|h_l^{\text{base}}\|_2 \le \gamma_{\max}$, and LOO pruning.
 
 ---
 

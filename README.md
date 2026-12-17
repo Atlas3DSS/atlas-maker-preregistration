@@ -18,10 +18,19 @@ Every building block in this repository extends or tests prior published or open
 - **Looped-LLM retrofits, halting limits, and latent dynamics:** *LoopUS: Recasting Pretrained LLMs into Looped Latent Refinement Models* (May 2026); *Do Halting Heads Really Save Compute in Looped Language Models?* (Oct 2026); *Decoding Looped Transformers Better for (Almost) Free* (Oct 2026); *Rectifying Latent Dynamics inside Looped Transformers* (Nov 2026).
 - **Multi-chart manifolds, cycle consistency, and Hodge theory:** **Stefan Schonsheck, Jie Chen, and Rongjie Lai** (*Chart Auto-Encoders*, 2019); **Qixing Huang and Leonidas Guibas** (*Consistent Shape Maps via SDP*, 2013); **Xiaoye Jiang, Lek-Heng Lim, Yuan Yao, and Yinyu Ye** (*HodgeRank $H^1$*, 2011).
 - **Hard/soft key separation and abstention:** **Lin Yutang** (MingKwai typewriter, `US Pat 2,613,795`); **Chu Bong-Foo** (Cangjie `X`, 1976/1982).
+- **Local-context conditioning:** **Clifford Geertz** (*Thick Description*, *The Interpretation of Cultures*, 1973).
 - **Dual-layer optics and asymmetric MoE routing:** Computational display local-dimming PSF / LCD shutter gain compensation / halo-suppression physics; LangChain Labs `raven-1` technical report (Dec 16, 2026).
 - **Open-weight hosts:** Alibaba Qwen Team (`Qwen3` / `Qwen3.5` dense, Apache-2.0); Inkling native looped-core architecture.
 
 See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
+
+---
+
+## Core Thesis & Falsifiable ML Core Hypothesis (`S = 0` Unrun Prior)
+
+**Core Thesis:** Representation spaces across modalities and contexts do not form a single stationary smooth manifold; they form a **non-stationary, context-fibered stratified mosaic** $G_t(c) = (\mathcal{A}_t(c), E_t(c), T_t(c))$ indexed by temporal, geographic, and social context $c = (t_{\text{epoch}}, g_{\text{geo}}, s_{\text{soc}})$ (**Geertzian local-context conditioning**), containing basins, valleys, seams, ridges, narrow bridges, sparse-degree peaks ($\deg \in \{1, 2\}$), and true singularities ($\mathcal{S}_{\text{sing}}$). No global coordinate chart is stationary across all $c$, while local physical, logical, and information-theoretic constraints remain binding; admissible local charts are strictly ordered by mechanical informational utility $U_{\text{mech}}(a \mid c, \Omega) = I(X_a; Y_a \mid c, \Omega) / (\operatorname{MDL}(F_a \mid c) + \lambda_E \Delta E_{\text{fric}})$, with bounded-scope elastic flexibility ($\Delta E_{\text{fric}} \le \delta_E$) inside basins and hard failure/singularity blowup outside them.
+
+**Falsifiable ML Core Hypothesis (`PREREGISTERED_UNRUN`):** Replacing forced global smoothing with a dual-airlock specialist cartography system—a compact backbone (`Qwen` dense + `Inkling` looper + continuous `VAE`, $\lambda_{\text{gen}} = 0$) bounded by deterministic Ingress (`flat-chart schema + Verified Ledger/n-gram`) and Egress (`e_cyc`, `e_tri`, HodgeRank $H^1$ curl, Mini-LED PSF/halo `H_halo`) airlocks executing strictly four ops (`FWD`, `INV`, `ZOOM`, `CHECK_SEAM`/`X`), composed with reversible `0/1/X` host clutches and 1-hop long-context chart factorization—**might** outperform both (a) untouched smooth generalist / single-manifold models (including weak native multi-hop long-context baselines) and (b) **zero-weight deterministic micromachine baselines** (local PCA + $O(d)$ Procrustes + exact `e_cyc`/`e_tri`/`H^1`/PSF deconvolution + BM25/SQLite 1-hop index + scalar entropy/margin gates) on **accuracy and seam-recall per real batched wall-millisecond and per Joule** ($U_{\text{batched}} = \operatorname{Acc}(\mathcal{B}) / \mathbb{E}[\max_{b \in \mathcal{B}} T_b]$), subject to `0.0` bystander drift, bounded residual RMS ($\le \gamma_{\max}$), and Leave-One-Out eviction of any neural bolt whose removal costs $\le \epsilon$.
 
 ---
 

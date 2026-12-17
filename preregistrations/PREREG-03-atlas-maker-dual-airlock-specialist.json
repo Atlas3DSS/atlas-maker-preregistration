@@ -50,6 +50,7 @@
     "conditioning_fiber": "Non-stationary context fiber c = (t_epoch, g_geo, s_soc); charts/transitions/thresholds are fiber-indexed, strictly ordered by mechanical informational utility U_mech = I(X;Y|c)/(MDL + lambda_E * Delta_E_fric), with bounded-scope elastic flexibility within friction-energy budget delta_E."
   },
   "prior_art_credits": [
+    "Clifford Geertz, Thick Description: Toward an Interpretive Theory of Culture (1973)",
     "Schonsheck, Chen, & Lai, Chart Auto-Encoders for Manifold Structured Data (2019) & Variational Atlas Autoencoders",
     "Cycle-consistent neural UV/surface parameterization",
     "Huang & Guibas, Consistent Shape Maps via Semidefinite Programming (2013)",
