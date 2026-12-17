@@ -3,7 +3,7 @@
 
 Validates:
   1. Verbatim Apache-2.0 LICENSE SHA-256.
-  2. Strict RFC-8259 JSON and unrun/honesty invariants on PREREG-01..03.
+  2. Strict RFC-8259 JSON and unrun/honesty invariants on PREREG-01..08.
   3. Exact 41-folder modality-stratified registry structure (maps flat/projected,
      tokenizers flat/projected, bridgers/collars/lenses, samples human_ab,
      samples hardcore_linguistics).
@@ -104,10 +104,10 @@ def main() -> int:
     if lic.is_file() and _sha256_file(lic) != APACHE_2_SHA256:
         errors.append(f"LICENSE sha256 mismatch: {_sha256_file(lic)} != {APACHE_2_SHA256}")
 
-    # Validate PREREG-01..05
+    # Validate PREREG-01..08
     prereg_files = sorted(PREREG_DIR.glob("PREREG-*.json"))
-    if len(prereg_files) != 5:
-        errors.append(f"Expected 5 PREREG-*.json files, found {len(prereg_files)}")
+    if len(prereg_files) != 8:
+        errors.append(f"Expected 8 PREREG-*.json files, found {len(prereg_files)}")
 
     for pf in prereg_files:
         try:

@@ -1,0 +1,72 @@
+{
+  "schema_version": "atlas-prereg/v1",
+  "prereg_id": "PREREG-06",
+  "title": "Central Airlock Chamber (AI Microkernel), O(N) Multi-Spoke Byzantine Parliamentarian Routing, and Three Failure-World Recovery Protocols",
+  "created_utc": "2026-12-17T09:52:00Z",
+  "status": "PREREGISTERED_UNRUN",
+  "empirical_runs_executed": 0,
+  "claims_priority_or_first": false,
+  "claims_implementation_complete": false,
+  "certifies_zero_unknowns": false,
+  "default_prior": "S=0_ASSUME_CRAP",
+  "audience": "agents_and_centaurs_only",
+  "depends_on": [
+    "PREREG-01 (small-dense parliamentarian uplift & mirror-twin early-abort X)",
+    "PREREG-02 (reversible 0/1/X host clutch, RMS collar, concurrent bitmasking)",
+    "PREREG-03 (dual-airlock specialist & HodgeRank H^1 / cycle / halo invariants)",
+    "PREREG-04 (universal constant-carrier equivalence & continuous-vs-discrete seam checks)"
+  ],
+  "prior_art_credits": [
+    "Lee D. Erman, Frederick Hayes-Roth, Victor R. Lesser, and D. Raj Reddy (1980, Hearsay-II Blackboard Architecture) and Barbara Hayes-Roth (1985, Blackboard Control Architecture)",
+    "Bernard J. Baars (1988, Global Workspace Theory)",
+    "Leslie Lamport, Robert Shostak, and Marshall Pease (1982, The Byzantine Generals Problem — 3f+1=4 single-fault localization bound)",
+    "Jochen Liedtke (1995, L4 Microkernel — minimal trusted kernel with untrusted user-space services communicating strictly through typed IPC ports)",
+    "John R. Boyd (OODA loop) and Karl Popper (falsificationism), synthesized into deterministic Observe-Orient-Falsify-Decide-Act (OOFDA) fail-closed phase gating where host-verified S=0 falsification strictly precedes decision and action",
+    "Achi Brandt (1977, Multi-Level Adaptive Solutions to Boundary-Value Problems / Multigrid V-cycles)",
+    "Xiao-Chuan Cai and Marcus Sarkis (1999, Restricted Additive Schwarz / RAS overlapping domain decomposition with ghost-cell boundary halos discarded on assembly)",
+    "Aditya Kusupati et al. (2022, Matryoshka Representation Learning / MRL nested coarse-to-fine prefixes) and Neil Zeghidour et al. (2021, SoundStream Residual Vector Quantization / RVQ)",
+    "John C. Gower (1975, Generalized Procrustes Analysis / GPA symmetric barycenter), Amit Singer and Hau-Tieng Wu (2012, Vector Diffusion Maps / VDM connection Laplacian synchronization), Facundo Memoli (2011, Gromov-Wasserstein metric), and Luca Moschella et al. (ICLR 2023, Relative Representations)",
+    "Anastasios N. Angelopoulos and Stephen Bates (Conformal Prediction and Conformal Risk Control), Isaac Ong et al. (2024, RouteLLM), and Lingjiao Chen, Matei Zaharia, and James Zou (2023, FrugalGPT cascading routers)"
+  ],
+  "mechanism": {
+    "central_airlock_chamber_microkernel": {
+      "thesis": "The model is not the computer; the deterministic Central Airlock Chamber is the microkernel, and heterogeneous off-the-shelf foundation models are untrusted (S=0) coprocessor spokes attached via linear O(N) ports rather than an O(N^2) pairwise mesh.",
+      "topology": {
+        "star_port_scaling": "N arbitrary off-the-shelf foundation models (or modalities) attach via N bidirectional ports (U_i, V_i) into one canonical shared Chamber state tuple C_t = (canonical_flat_chart, verified_ledger_state, residual_error_vector, cycle_H1_curl_register, phase_gate_receipt), replacing N(N-1)/2 pairwise airlocks with N standardized ports.",
+        "byzantine_4_spoke_localization": "With 2 spokes, disagreement detects a fault (e_12 > tau) without localizing which spoke hallucinated; scaling to 3f+1 = 4 heterogeneous spokes enables deterministic single-fault (f=1) localization via pairwise cycle residuals and HodgeRank H^1 curl across the 6 edges of K_4, while lazy 2->4 escalation keeps steady-state compute at 2 spokes on flat in-basin floors.",
+        "oofda_fail_closed_gate": "Every chamber transition passes through a deterministic 5-stage Observe -> Orient -> Falsify -> Decide -> Act phase gate; any S=0 verifier failure blocks commitment and emits an exact structural nogood receipt."
+      }
+    },
+    "three_failure_world_recovery_protocols": {
+      "world_1_lossy_bus_bottleneck": {
+        "failure_mode": "Routing M_i -> Chamber -> M_j loses fine-grained high-frequency signal compared to direct M_i <-> M_j coupling or monolithic execution.",
+        "recovery_mechanisms": [
+          "Multigrid V-cycle hierarchy (Brandt 1977) with nested coarse-to-fine Matryoshka/RVQ chamber prefixes (r_coarse -> r_mid -> r_fine) promoted strictly on residual e_t > tau_bus.",
+          "Restricted Additive Schwarz (RAS, Cai & Sarkis 1999) local Ghost-Cell Halo patch carrying explicit metadata truth_claim=false: local spoke boundaries receive a thin overlapping partial-false cushion strictly to absorb seam discontinuity and pay a bounded local smoothing tax, then the halo is deterministically discarded on global Chamber assembly so zero false halo bytes enter canonical ledger state."
+        ]
+      },
+      "world_2_anchor_bias_corrupted_chamber_frame": {
+        "failure_mode": "Pinning Chamber basis coordinates to any single vendor/model family (monoculture anchor) silently propagates that anchor's rank deficiency, tokenizer bias, or blind spots to every attached spoke.",
+        "recovery_mechanisms": [
+          "Symmetric anchor-free Chamber basis constructed via multi-family Generalized Procrustes Analysis (GPA) barycenter, Vector Diffusion Maps (VDM) connection-Laplacian O(d) synchronization, and Gromov-Wasserstein / relative-representation relational invariants.",
+          "Adversarial blinded-anchor perturbation test: inject deliberate rank collapse, subspace rotation, or bias into any single spoke and verify that the anchor-free Chamber recovers invariant alignment where a single-anchor Chamber fails."
+        ]
+      },
+      "world_3_bus_overhead_and_latency_tax": {
+        "failure_mode": "Multi-spoke Chamber serialization, verification, and escalation burn more wall-milliseconds or Joules than direct single-model execution or simple SC@3 voting.",
+        "recovery_mechanisms": [
+          "Conformal Risk-Controlled lazy 2->4 escalation: dispatch 2 cheap orthogonal spokes on flat low-residual inputs, early-exit when calibrated conformal set size <= 1 and deterministic invariants pass, and escalate to 4 spokes strictly when residual e_t > tau_esc.",
+          "Zero-weight 0-NN pre-chamber sieve + deterministic forced-deferral collar (zero neural gating weights) filtering trivial/duplicate or hard-verifiable inputs before touching multi-spoke LLM inference.",
+          "Strict H0 comparator: meter accuracy-per-batched-wall-ms and accuracy-per-Joule against (a) direct single-model execution, (b) simple SC@3 majority vote, and (c) zero-weight deterministic sieve + ledger alone."
+        ]
+      }
+    }
+  },
+  "kill_conditions": [
+    "KILL_WORLD1_LOSSY_BUS: If neither multigrid nested chamber widening nor RAS ghost-cell halo recovery closes the accuracy/signal gap against direct pairwise M_i <-> M_j coupling on held-out seam tasks, kill the centralized Chamber bottleneck for that modality pair.",
+    "KILL_WORLD2_ANCHOR_SYNC: If anchor-free VDM/GPA/GW Chamber construction fails to outperform a blinded single-family anchor under adversarial spoke corruption, kill anchor-free synchronization and log the exact failure manifold.",
+    "KILL_WORLD3_BUS_OVERHEAD: If conformal lazy 2->4 escalation plus 0-NN forced-deferral collar fails to beat BOTH direct single-model execution AND SC@3 on accuracy-per-wall-ms or accuracy-per-Joule (strict batched straggler accounting max_b T_b), kill the Chamber router and ship direct execution or deterministic sieve alone.",
+    "KILL_GHOST_HALO_LEAK: Kill any RAS ghost-cell halo implementation if even a single halo byte (truth_claim=false) leaks into committed Chamber ledger state or degrades clean-interior (m=0) fidelity."
+  ],
+  "adjudication_rule": "Symmetric 99% cluster-bootstrap CI exclusion with Holm-Bonferroni correction across failure-world and recovery contrasts; NO requires ci99_hi < tau (never conflated with p_holm >= 0.05); straddling CIs adjudicate strictly as NOT_KNOWABLE."
+}

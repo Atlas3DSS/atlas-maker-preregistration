@@ -1,0 +1,79 @@
+{
+  "schema_version": "atlas-prereg/v1",
+  "prereg_id": "PREREG-08",
+  "title": "Unified Portable Representation Mechanisms (Plato's Key, Platonic Slide, Platonic Reel), Two-Tier Riemannian Retraction, and Empirical Task-to-Mechanism Dispatch Relation",
+  "created_utc": "2026-12-17T09:52:00Z",
+  "status": "PREREGISTERED_UNRUN",
+  "empirical_runs_executed": 0,
+  "claims_priority_or_first": false,
+  "claims_implementation_complete": false,
+  "certifies_zero_unknowns": false,
+  "default_prior": "S=0_ASSUME_CRAP",
+  "audience": "agents_and_centaurs_only",
+  "depends_on": [
+    "PREREG-02 (reversible 0/1/X host clutch, RMS collar, Lie-algebra SO(d) element)",
+    "PREREG-04 (universal constant-carrier equivalence & continuous-vs-discrete seam checks)",
+    "PREREG-06 (Central Airlock Chamber & three failure-world recovery protocols)",
+    "PREREG-07 (ROYGBIV 7-band spectral tokenizer gradient & optical lens prism)"
+  ],
+  "prior_art_credits": [
+    "Vivien Cheng, Jerry Liu, Morris Yau, and Chris Re (Stanford Hazy Research, Plato's Key, 2026-11-25) and Atlas3DSS/platos-key-swiglu-pullback (Apache-2.0)",
+    "Cross-LoRA (2025, training-free cross-architecture LoRA transfer via subspace alignment), StelLA / Stiefel-LoRA (2025, Stiefel-manifold orthogonal low-rank adapters), SOAR (2026), and FAST (2026)",
+    "Alisa Liu et al. (2024, Tuning Language Models by Proxy / logit-space guidance without base weight edits)",
+    "P.-A. Absil, R. Mahony, and R. Sepulchre (2008, Optimization Algorithms on Matrix Manifolds — Riemannian retraction operators on Stiefel/Grassmann manifolds)",
+    "Urvashi Khandelwal, Omer Levy, Dan Jurafsky, Luke Zettlemoyer, and Mike Lewis (ICLR 2020, Generalization through Memorization: Nearest Neighbor Language Models / kNN-LM)",
+    "Aaron van den Oord, Oriol Vinyals, and Koray Kavukcuoglu (NeurIPS 2017, Neural Discrete Representation Learning / VQ-VAE) and Mark Y. Liberman and Lynn A. Streeter (1978, constant-carrier reiterant prosody)",
+    "sabicap/sabi-noema-1.5 (Apache-2.0, LoopRes R=2 looped-residual middle-layer architecture, arXiv:2611.31094 — noted as external looped-state prior art for recurrent reel dynamics)",
+    "Atlas3DSS/ComfyUI-Atlas-LoRA-Manifold (Apache-2.0, strict permissive license collar separating clean OSI adapters and aggregate geometric laws from quarantined community/NC checkpoints)"
+  ],
+  "mechanism": {
+    "three_portable_artifact_primitives": {
+      "platos_key": {
+        "analogy_and_role": "Static canonical linear port — closed-form FP64 orthogonal/affine pullback mapping a donor space into the canonical Airlock Chamber coordinate chart.",
+        "canonical_schema": "Portable .safetensors container storing orthogonal basis matrices (U, V), mean/scale whitening stats, exact residual RMS collar gamma_max, license/provenance manifest, and S=0 verification checksums.",
+        "expected_regime": "Flat or near-linear cross-model/cross-modal translations (e.g. text-encoder grafting, rigid O(d) alignment inside one smooth chart basin)."
+      },
+      "platonic_slide": {
+        "analogy_and_role": "35mm slide-projector carousel cartridge — a discrete, high-salience, low-rank frozen moment (rank-1/2/k basis pair) that projects from compact canonical coordinates onto any compatible host stack via reversible 0/1/X clutching.",
+        "canonical_schema": "Portable .safetensors cartridge holding canonical Stiefel/orthogonal low-rank factors (A_canon, B_canon) obeying pairwise mutual orthogonality P_m P_n = 0 for non-interfering carousel stacking, coupled with a per-host projection port Key_h and zero-init tanh/RMS safety collar.",
+        "strict_license_collar": "Any publicly distributable Apache-2.0 Slide prior may be constructed ONLY from explicitly permissive OSI-licensed artifacts and aggregate geometric laws; community/NC/unknown weights remain strictly quarantined for read-only diagnostics with 0 weight baking.",
+        "expected_regime": "Stationary discrete concept, style, skill, or fact injections with localized basin support and zero temporal phase dependency."
+      },
+      "platonic_reel": {
+        "analogy_and_role": "Reel-to-reel phase-locked continuous trajectory ribbon — a parameterized curve gamma(t) through canonical Chamber space with explicit splice seams {t_s} and deterministic boundary collars.",
+        "canonical_schema": "Portable .safetensors + JSON ribbon storing phase-indexed control knots {gamma(t_k)}, tangent velocity/curvature frames, explicit splice-seam metadata {t_s} (where discrete cuts or regime transitions occur), constant-carrier / zero-timbre biometric collar (for audio/prosody reels with 0 B raw speaker waveform), and bounded energy/RMS envelope.",
+        "expected_regime": "Time-indexed, cadence-locked, or multi-step dynamical trajectories (prosodic contours, video motion/lighting arcs, multi-turn algorithmic/looped reasoning paths, diffusion denoising schedules)."
+      }
+    },
+    "two_tier_riemannian_retraction_and_splice_compiler": {
+      "tier_1_smooth_retraction": "Inside verified chart basins (low curvature, small chord-ratio distortion, below true-hole threshold), map host updates via smooth Riemannian retraction R_global onto Stiefel/orthogonal coordinates with exact RMS clamping <= gamma_max.",
+      "tier_2_true_hole_abstain_and_splice": "When the ROYGBIV Flashlight Violet/Indigo band detects a genuine topological tear (d_global > tau_hole or sharp foldover), DO NOT force continuous interpolation; emit explicit TRUE_HOLE_ABSTAIN, cut the trajectory at splice seam t_s, and hand the gap to a deterministic splice compiler or verified ledger/0-NN lookup."
+    },
+    "empirical_dispatch_relation_phase_diagram": {
+      "core_epistemic_rule": "The mapping R(task_geometry -> mechanism) is NOT assumed from intuition ('it might not be what we think'). Every candidate mechanism must compete head-to-head across task-geometry features to empirically discover the actual winning phase boundaries.",
+      "task_geometry_observables": [
+        "intrinsic_dimension_and_spectral_rank (effective PR, tail decay)",
+        "local_curvature_and_H1_curl (flat basin vs smooth curve vs non-integrable cycle)",
+        "topological_hole_and_seam_density (true-hole rate, kMinChordRatio)",
+        "temporal_phase_coupling (stationary vs phase-locked sequential autocorrelation)",
+        "exact_memorization_vs_generalization_ratio (ledger/0-NN hit rate vs OOD shift)"
+      ],
+      "competing_mechanisms": [
+        "ZERO_WEIGHT_LEDGER_OR_0NN (Verified Ledger / exact n-gram / 0-NN sieve)",
+        "DIRECT_SINGLE_HOST (untouched foundation model baseline)",
+        "PLATOS_KEY (static linear pullback port)",
+        "PLATONIC_SLIDE (orthogonal low-rank carousel cartridge)",
+        "PLATONIC_REEL (phase-locked trajectory ribbon with splice seams)",
+        "CHAMBER_COMPOSITE (Airlock Chamber orchestrating Key/Slide/Reel + lazy 2->4 spokes)"
+      ],
+      "evaluation_metric": "Empirical Pareto frontier of held-out accuracy and bystander-preservation (0.0 clean-domain regression) per batched wall-millisecond, per Joule, and per stored byte across all task-geometry cells."
+    }
+  },
+  "kill_conditions": [
+    "KILL_SLIDE_PORTABILITY: If a canonical Platonic Slide transferred across distinct host families via a Key port fails to beat naive host-native few-shot prompting or zero-weight 0-NN retrieval (or violates P_m P_n = 0 bystander non-interference), kill cross-host Slide portability for that modality.",
+    "KILL_REEL_CONTINUITY: If phase-indexed Platonic Reels fail to outperform a discrete sequence of independent Slides or standard autoregressive decoding on phase-locked temporal tasks (prosody, motion, looped trajectories), kill continuous Reel parameterization.",
+    "KILL_DISPATCH_COMPLEXITY: If the empirical phase diagram R(task_geometry -> mechanism) collapses such that one simpler mechanism (e.g. Verified Ledger/0-NN + Direct Host) Pareto-dominates Key/Slide/Reel across >=90% of tested task-geometry cells, prune the dominated mechanisms without exception.",
+    "KILL_TWO_TIER_RETRACTION: If TRUE_HOLE_ABSTAIN + splice cutting does not reduce catastrophic cross-seam error compared to naive global interpolation on verified hole benchmarks, kill the two-tier retraction split."
+  ],
+  "adjudication_rule": "Symmetric 99% cluster-bootstrap CI exclusion with Holm-Bonferroni correction across every cell of the empirical dispatch matrix; NO requires ci99_hi < tau; straddling CIs adjudicate strictly as NOT_KNOWABLE; all portable artifact schemas enforced with 0 B raw PII/biometrics and strict OSI license collar."
+}

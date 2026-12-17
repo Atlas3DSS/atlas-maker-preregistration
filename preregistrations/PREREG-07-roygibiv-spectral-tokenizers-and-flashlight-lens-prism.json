@@ -1,0 +1,65 @@
+{
+  "schema_version": "atlas-prereg/v1",
+  "prereg_id": "PREREG-07",
+  "title": "ROYGBIV 7-Band Multi-Resolution Spectral Tokenizer Gradient, Orthogonal Pure-OSI Basis Swapping, and ROYGBIV Flashlight Optical Lens Prism",
+  "created_utc": "2026-12-17T09:52:00Z",
+  "status": "PREREGISTERED_UNRUN",
+  "empirical_runs_executed": 0,
+  "claims_priority_or_first": false,
+  "claims_implementation_complete": false,
+  "certifies_zero_unknowns": false,
+  "default_prior": "S=0_ASSUME_CRAP",
+  "audience": "agents_and_centaurs_only",
+  "depends_on": [
+    "PREREG-03 (flat-chart canonical schemas & multi-chart manifold mapping)",
+    "PREREG-04 (universal constant-carrier & continuous-vs-discrete seam falsification)",
+    "PREREG-06 (Central Airlock Chamber & RAS ghost-cell halo seam cushion)"
+  ],
+  "prior_art_credits": [
+    "Philip Gage (1994, Byte Pair Encoding / BPE compression) and Rico Sennrich, Barry Haddow, and Alexandra Birch (ACL 2016, Neural Machine Translation of Rare Words with Subword Units)",
+    "Yonghui Wu et al. (2016, Google WordPiece subword tokenization)",
+    "Taku Kudo (ACL 2018, Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates / Unigram Language Model)",
+    "Ivan Provilkov, Dmitrii Emelianenko, and Elena Voita (ACL 2020, BPE-Dropout: Simple and Effective Subword Regularization — stochastic segmentation dithering)",
+    "Achi Brandt (1977, Multigrid multi-scale spatial frequency separation) and Stephane Mallat (1989, Multiresolution wavelet filter banks)",
+    "Zhenyue Zhang and Hongyuan Zha (SIAM J. Sci. Comput. 2004, Principal Manifolds and Nonlinear Dimensionality Reduction via Tangent Space Alignment / LTSA)",
+    "Xiao-Chuan Cai and Marcus Sarkis (1999, Restricted Additive Schwarz / RAS overlapping boundary halos)",
+    "Xiaoye Jiang et al. (2011, HodgeRank H^1 curl) and Nicolas Auguste Tissot (1881, Jacobian-SVD distortion)"
+  ],
+  "mechanism": {
+    "part_a_roygibiv_spectral_tokenizer_gradient": {
+      "core_falsifiable_claim": "Adding collinear clone tokenizers (e.g. multiple 150k BPE variants trained on identical corpora) inflates boundary-cut redundancy without raising projection rank, whereas a deliberate 7-band multi-resolution spectral gradient (ROYGBIV) across segmentation scales and algorithms plus inverse-Gram whitening and controlled micro-dither (BPE-dropout / Unigram sampling) maximizes effective boundary-cut participation ratio (PR) and OOD cross-script/morphological seam fidelity.",
+      "seven_band_cleanroom_spectrum": [
+        {"band": "Violet", "scale": "256 exact UTF-8 bytes", "algorithm": "Deterministic byte-level (zero merges)", "role": "Lossless ultra-high-frequency ground floor / OOV & glitch safety"},
+        {"band": "Indigo", "scale": "1,024 vocab", "algorithm": "Unigram LM (cleanroom OSI corpus)", "role": "Character-cluster & short morpheme atoms"},
+        {"band": "Blue", "scale": "2,048 vocab", "algorithm": "Byte-BPE (cleanroom OSI corpus)", "role": "Short syllable / sub-morpheme stems"},
+        {"band": "Green", "scale": "4,096 vocab", "algorithm": "Unigram LM (cleanroom OSI corpus)", "role": "Balanced mid-band morphological bridge"},
+        {"band": "Yellow", "scale": "8,192 vocab", "algorithm": "WordPiece (cleanroom OSI corpus)", "role": "Likelihood-ratio affix & stem boundaries"},
+        {"band": "Orange", "scale": "16,384 vocab", "algorithm": "Byte-BPE (cleanroom OSI corpus)", "role": "Multi-morpheme lexical chunks"},
+        {"band": "Red", "scale": "32,768 vocab", "algorithm": "Unigram LM + Byte-BPE pair (cleanroom OSI corpus)", "role": "Macro phrase / high-frequency word compression"}
+      ],
+      "orthogonality_and_swap_controls": {
+        "boundary_cut_gram": "Compute exact pairwise boundary-cut agreement Gram matrix G_{st} over held-out multilingual/code/noisy corpora and effective participation ratio PR(G) = (tr G)^2 / tr(G^2).",
+        "greedy_orthogonal_osi_core": "Select minimum-redundancy pure-OSI pretrained tokenizer subset (MIT/Apache-2.0 only; non-OSI ToU tokenizers strictly excluded from production basis) and apply inverse-Gram whitening G^{-1/2} before projection.",
+        "micro_dither_vs_clone_bloat": "Compare deterministic greedy single-tokenizer projection vs collinear clone stacking vs ROYGBIV 7-band gradient vs controlled BPE-dropout / Unigram micro-dither (p_drop in {0.01, 0.05, 0.10}) on OOD morphological/typological and cross-script projection error."
+      }
+    },
+    "part_b_roygibiv_flashlight_optical_lens_prism": {
+      "core_falsifiable_claim": "A single fixed-neighborhood k or single-operator manifold probe conflates macro basin topology, smooth curved folds, sharp ridges, and true singularities; splitting Plato's Flashlight into a 7-band ROYGBIV optical lens bank spanning coarse-to-microscopic spatial frequencies exposes which distortion scale lives where and permits cheap adaptive lens dispatch.",
+      "seven_band_lens_prism": [
+        {"band": "Red", "spatial_scale": "Macro basin / coarse clustering (k = 4..8 global landmarks)", "operator": "Global Procrustes / coarse landmark triangulation", "target_signal": "Disconnected components and macro-domain separation"},
+        {"band": "Orange", "spatial_scale": "Basin envelope (broad kNN, low-frequency spectral modes)", "operator": "Graph Laplacian low-order eigenmodes", "target_signal": "Gross basin drift and multi-domain mixing"},
+        {"band": "Yellow", "spatial_scale": "Local tangent chart (medium kNN, LTSA / local PCA)", "operator": "Degree-1 linear tangent-plane alignment", "target_signal": "Flat in-basin linear transport vs first departure from flatness"},
+        {"band": "Green", "spatial_scale": "Curved seam transition + RAS ghost-cell halo", "operator": "Shrunk nonlinear degree-2/RBF seam pullback with OOF gate & discarded boundary halo", "target_signal": "Smoothly curved recoverable cross-chart seams without null overfitting"},
+        {"band": "Blue", "spatial_scale": "Curvature & non-integrable transport", "operator": "Combinatorial HodgeRank H^1 curl and triangle cycle residual e_tri", "target_signal": "Path-dependent holonomy and inconsistent local bridges"},
+        {"band": "Indigo", "spatial_scale": "Sharp ridge & foldover detector", "operator": "Minimum chord-to-geodesic ratio kMinChordRatio and Tissot Jacobian-SVD condition number", "target_signal": "Pinched ridges, self-intersections, and acute folding"},
+        {"band": "Violet", "spatial_scale": "Microscopic singularity & interior-bleed guard", "operator": "True-hole global distance d_global, smooth-floor non-regression sentinel, and null-calibrated abstention boundary", "target_signal": "Irreducible topological tears requiring TRUE_HOLE_ABSTAIN rather than forced projection"}
+      ]
+    }
+  },
+  "kill_conditions": [
+    "KILL_ROYGBIV_TOKENIZER_GRADIENT: If the 7-band ROYGBIV cleanroom tokenizer gradient plus inverse-Gram whitening fails to beat BOTH (a) a single pure-OSI tokenizer + BPE-dropout micro-dither AND (b) an equal-count collinear BPE clone stack on held-out cross-script/morphological projection error per wall-ms, kill multi-band tokenizer training and keep the simpler winning basis.",
+    "KILL_MICRO_DITHER: If stochastic BPE-dropout / Unigram micro-dither adds variance or latency without improving held-out OOD boundary-seam robustness over deterministic segmentation, kill stochastic dithering.",
+    "KILL_ROYGBIV_LENS_PRISM: If decomposing Plato's Flashlight into the 7-band ROYGBIV optical prism fails to improve seam/singularity separation OR fails to reduce false activations on scrambled/linear/heavy-tail nulls compared to a single fixed-scale Flashlight lens, collapse the prism back to the minimal surviving lens bands (strict LOO eviction)."
+  ],
+  "adjudication_rule": "Symmetric 99% cluster-bootstrap CI exclusion with Holm-Bonferroni correction across held-out OOD corpora, language families, and null controls; NO requires ci99_hi < tau; straddling CIs adjudicate strictly as NOT_KNOWABLE; zero non-OSI tokenizers permitted in production basis."
+}
