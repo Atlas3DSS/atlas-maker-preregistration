@@ -61,8 +61,8 @@
     "Harne, Pandya, & Nambi (arXiv:2612.08251), LoopUS (May 2026), Do Halting Heads Really Save Compute? (Oct 2026)"
   ],
   "kill_conditions": [
-    "KILL_NEURAL_TRANSLATOR: Must beat a zero-weight deterministic baseline (local chart PCA + orthogonal Procrustes transitions + exact HodgeRank H^1 curl + exact cycle-consistency residual + deterministic PSF/deconvolution) on seam recall-per-ms at matched FPR and zoom-call efficiency. If the deterministic baseline ties or wins, kill the neural specialist and ship the pure deterministic micromachine atlas.",
-    "KILL_VAE_LOO: Run Leave-One-Out ablation removing the continuous VAE bottleneck (Qwen+Inkling only). If removing the VAE costs <= epsilon on seam recall-per-ms or zoom calibration, evict the VAE.",
+    "KILL_NEURAL_TRANSLATOR: Must beat a zero-weight deterministic baseline (local chart PCA + proper Wahba/Kabsch O(d)/SO(d) Procrustes + Helmert 1880 / Kron 1939 seam-torn Schur stitching + Discrete Morse-Smale 1925 basin/ridge/peak extraction + Eckmann 1944 / HodgeRank H^1 curl + Hansen-Ghrist 2019 Cellular Sheaf Laplacian + exact cycle-consistency residual + Brown 1958 bundle adjustment + deterministic PSF/deconvolution) on seam recall-per-ms at matched FPR and zoom-call efficiency. If the deterministic baseline ties or wins, kill the neural specialist and ship the pure deterministic micromachine atlas.",
+    "KILL_VAE_LOO: Run Leave-One-Out ablation removing the continuous VAE bottleneck (Qwen+Inkling only) AND benchmark VAE variance ZOOM against zero-weight Tissot (1881) Jacobian-SVD distortion trigger omega = 2*arcsin((a-b)/(a+b)). If Tissot or no-VAE matches within epsilon on seam recall-per-ms or zoom calibration, evict the VAE.",
     "KILL_LOOPER_LOO: Run Leave-One-Out ablation removing iterative multi-pass looping (single-pass dense Qwen only). If single-pass ties batched wall-ms performance, evict the looper."
   ],
   "adjudication_rule": "Symmetric 99% bootstrap CI exclusion around substantive thresholds with Holm-Bonferroni correction; straddling CIs adjudicate strictly as NOT_KNOWABLE. All empirical evaluation runs strictly blinded until audited."

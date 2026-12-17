@@ -69,7 +69,8 @@
     "Untouched frozen dense base (direct-first)",
     "Raw token logit entropy threshold",
     "Top-2 logit margin threshold",
-    "Deterministic n-gram repeat detector + hard thinking token cap"
+    "Deterministic n-gram repeat detector + hard thinking token cap",
+    "Takens (1981) delay-embedding trajectory threshold on 1D scalar entropy/margin/norm telemetry (zero learned weights)"
   ],
   "hard_monotonic_invariants": [
     "Zero regression on strict tool-schema execution accuracy vs Arm_0",

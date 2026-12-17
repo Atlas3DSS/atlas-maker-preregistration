@@ -15,6 +15,7 @@
     "PREREG-02 (reversible 0/1/X host clutch + RMS collar + Lie-algebra SO(d) element)"
   ],
   "prior_art_credits": [
+    "Edwin Land & John McCann (1971, Retinex / Neumann Poisson PDE albedo-shading separation); Robert T. Frankot & Rama Chellappa (1988, zero-curl normal-to-height integrability); F. R. Helmert (1880), N. A. Tissot (1881), B. Eckmann (1944), J. Hansen & R. Ghrist (2019)",
     "DiffDoctor, IntrinsicDiffusion, Difix / GSFixer / GSFix3D, CURE (Concept Unlearning via Orthogonal Representation Editing), UCE (Unified Concept Editing), and SAeUron / DiT SAE steering (2024-2026 — documenting in-step sampler breakdown, uncoupled G-buffer drift, multi-turn VAE encode-decode drift, and SVD/SAE collateral bleaching)",
     "Harry Barrow & Jay Tenenbaum (1978, Intrinsic Images)",
     "Robert T. Frankot & Rama Chellappa (1988, zero-curl normal-to-height integrability)",
@@ -42,7 +43,7 @@
       }
     },
     "stage_3_bounded_repair_hierarchy": [
-      "Tier 1 (zero weights first): deterministic route-around / projection (Frankot-Chellappa zero-curl projection, deterministic de-ringing/halo cleanup, deterministic exact overlay/LPC collar) — strictly decoupled from reverse-diffusion solver steps so accelerated/flow-matching samplers are never broken.",
+      "Tier 1 (zero weights first): deterministic route-around / projection (1971 Land-McCann Neumann Poisson Retinex albedo-shading unmixing, 1988 Frankot-Chellappa zero-curl projection, 1881 Tissot Jacobian-SVD distortion mask, deterministic de-ringing/halo cleanup, deterministic exact overlay/LPC collar) — strictly decoupled from reverse-diffusion solver steps so accelerated/flow-matching samplers are never broken.",
       "Tier 2 (only if Tier 1 insufficient): spatial/channel-masked reversible s(0)=0 tanh(s) or Lie-algebra R_a(s)=exp(tanh(s)*Omega_a) collar applied strictly on dirty mask m=1 with HARD ZERO-VAE-REENCODE BYPASS on clean tiles m=0 (eliminating multi-turn VAE encode->decode drift), joint depth-normal consistency check (preventing uncoupled head drift), and residual RMS <= gamma_max (blocking CURE/UCE/SAE semantic bleaching)."
     ]
   },
