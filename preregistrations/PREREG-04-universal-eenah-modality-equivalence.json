@@ -11,6 +11,7 @@
   "default_prior": "S=0_ASSUME_CRAP",
   "audience": "agents_and_centaurs_only",
   "prior_art_credits": [
+    "Harry Barrow & Jay Tenenbaum (1978, Intrinsic Images); Robert T. Frankot & Rama Chellappa (1988, height-normal zero-curl integrability); ETH Zurich Marigold (prs-eth); EnVision Research Lotus/Lotus-2 (Apache-2.0); Depth Anything V2 (Apache-2.0); RGB<->X / NVIDIA DiffusionRenderer (prior-art reference)",
     "Dan-E. Nilsson & Susanne Pelger (eye evolution stages); Gaspar Jekely / Detlev Arendt EMBL (Platynereis dumerilii two-cell dyad eye); Greg Gavelis / Brian Leander UBC (Warnowiid dinoflagellate ocelloid); Albert Rose (1948, Rose criterion / Poisson shot-noise contrast floor C_min = k/sqrt(N))",
     "Mark Y. Liberman & Lynn A. Streeter, Use of nonsense-syllable mimicry in the study of prosodic phenomena (1978)",
     "Vivien Cheng, Jerry Liu, Morris Yau, & Chris Re, Plato's Key (Stanford Hazy Research, 2026-11-25)",
@@ -31,11 +32,12 @@
     {
       "modality": "image",
       "baseline_status": "PREREGISTERED_UNRUN",
-      "constant_carrier_w0": "Physics-grounded minimal visual carriers (semantic/object Var == 0): (a) 2-pole luminance dipole (Platynereis 2-cell dyad equivalent), (b) low-frequency Gaussian cloud gradients, and (c) minimal 3-to-5-point constellations (Triad+ static 2D gradient / SE(2) angle-ratio carrier)",
-      "modulation_p": "Continuous Weber contrast sweep C = Delta_N / N above Rose shot-noise floor C_min(N) = k/sqrt(N), illumination azimuth/elevation, spatial blur scale, and constellation rotation/scale contour",
-      "unseen_carrier_w_prime": "Disjoint cloud bandwidth / unseen constellation point topology w' (zero semantic overlap)",
-      "singularity_control_p_null": "Sub-Rose shot-noise floor (C << C_min = k/sqrt(N), Poisson noise indistinguishable from uniform grey) or phase-scrambled white noise",
-      "model_families_ge_3": ["DINOv2 (SSL ViT)", "OpenCLIP / SigLIP (contrastive)", "ConvNeXt (CNN)"]
+      "constant_carrier_w0": "Physics-grounded minimal visual carriers (semantic/object Var == 0): (a) 2-pole luminance dipole (Platynereis 2-cell dyad equivalent), (b) low-frequency Gaussian cloud gradients, (c) minimal 3-to-5-point constellations (Triad+ static 2D gradient), AND (d) separate G-buffer + chromatic flat maps (height z(x,y) distinct from luminance I, surface normals n with Frankot-Chellappa curl check, albedo rho, shading S, roughness/metallic, plus RGB/CMYK/opponent L*a*b* probes)",
+      "modulation_p": "Continuous Weber contrast sweep C = Delta_N / N above Rose shot-noise floor C_min(N) = k/sqrt(N), separate height-relief z(x,y) gradient sweep, chromatic/opponent axis sweeps, illumination azimuth/elevation, spatial blur scale, and constellation rotation/scale contour",
+      "unseen_carrier_w_prime": "Disjoint cloud bandwidth / unseen height-relief topology / unseen constellation topology w' (zero semantic overlap)",
+      "singularity_control_p_null": "Sub-Rose shot-noise floor (C << C_min = k/sqrt(N)), flat zero-height plane (grad z == 0), nonzero normal-curl impossible-surface cliff, or phase-scrambled white noise",
+      "channel_pruning_rule": "Emit ALL separate G-buffer and chromatic channels offline (e.g., pure-OSI Depth Anything V2 / Lotus-2 / Marigold-IID + deterministic RGB/CMYK/Lab decompositions), score each channel independently (O(d) alignment, Frankot-Chellappa / Hodge H^1 curl, conditional MI I(c_k; h | c_{-k})), and apply LOO Pruning Ratchet to evict redundant channels (<= eps) before live Cartographer Engine deployment.",
+      "model_families_ge_3": ["DINOv2 (SSL ViT)", "OpenCLIP / SigLIP (contrastive)", "ConvNeXt (CNN)", "Pure-OSI G-buffer extractors: Depth Anything V2 / Lotus-2 / Marigold"]
     },
     {
       "modality": "video",

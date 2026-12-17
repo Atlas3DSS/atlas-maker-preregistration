@@ -16,7 +16,8 @@
     "Gate C: Calibrated seam and blind-spot detector baselines sealed and audited",
     "Gate D: Canonical cycle-consistency oracle (Huang & Guibas 2013, g_CA g_BC g_AB ~ I) verified",
     "Gate E: Official public-domain / CC BY-SA narrow flat-map corpus (zero scraping) prepared",
-    "Gate F: PREREG-01 and PREREG-02 reversible 0/1/X clutch and atomic trainer interface verified"
+    "Gate F: PREREG-01 and PREREG-02 reversible 0/1/X clutch and atomic trainer interface verified",
+    "Gate G: PREREG-04 universal constant-carrier (eenah) modality seams and multi-channel G-buffer/chromatic flat-map stack (height z, normals n, albedo rho, shading S, roughness/metallic, optical flow, RGB/CMYK/opponent, Frankot-Chellappa curl check, LOO channel pruning) characterized BEFORE launching the Cartographer Engine"
   ],
   "core_design_hypothesis": "Rather than preserving generalist fluency, intentionally accept high generalist language loss ('mega loss elsewhere') to dedicate 100% of a compact specialist architecture plus deterministic micromachine oracles to compiling verified atlases (narrow flat charts + verified transition maps + seam/halo receipts) over arbitrary noisy domains.",
   "closed_dynamical_system_components": {

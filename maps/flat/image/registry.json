@@ -27,6 +27,18 @@
       "pvft_or_kill_criterion": "PREREG-03: beat zero-weight deterministic local-PCA + PSF deconvolution on seam recall-per-ms and zoom efficiency."
     },
     {
+      "artifact_id": "flat_image_multichannel_gbuffer_and_chromatic_stack",
+      "epistemic_status": "HYPOTHESIZED",
+      "empirical_runs_executed": 0,
+      "math_object": "Separate flat-map channel stack emitted wide offline before Cartographer Engine launch: height map z(x,y) (distinct from 0..1 luminance I) + normals n(x,y) with Frankot-Chellappa curl check (d_y d_x z - d_x d_y z = 0) + albedo rho + shading S + roughness/metallic + RGB/CMYK/opponent L*a*b* probes, reduced via LOO channel pruning",
+      "hf_repo_id": null,
+      "hf_url": null,
+      "code_repo_url": "https://github.com/Atlas3DSS/atlas-maker-preregistration",
+      "revision_pin": "PREREG-04",
+      "license": "Apache-2.0",
+      "pvft_or_kill_criterion": "PREREG-04 Gate G: evict any channel k whose conditional MI I(c_k; h | c_{-k}) or LOO seam-recall/O(d) contribution <= eps; keep only pure-OSI extractors (Apache-2.0/MIT) for weights."
+    },
+    {
       "artifact_id": "flat_image_local_scientific_imagery",
       "epistemic_status": "NEEDS_LOCAL_CONTEXT_TRIAL",
       "empirical_runs_executed": 0,
