@@ -11,6 +11,7 @@
   "default_prior": "S=0_ASSUME_CRAP",
   "audience": "agents_and_centaurs_only",
   "prior_art_credits": [
+    "Dan-E. Nilsson & Susanne Pelger (eye evolution stages); Gaspar Jekely / Detlev Arendt EMBL (Platynereis dumerilii two-cell dyad eye); Greg Gavelis / Brian Leander UBC (Warnowiid dinoflagellate ocelloid); Albert Rose (1948, Rose criterion / Poisson shot-noise contrast floor C_min = k/sqrt(N))",
     "Mark Y. Liberman & Lynn A. Streeter, Use of nonsense-syllable mimicry in the study of prosodic phenomena (1978)",
     "Vivien Cheng, Jerry Liu, Morris Yau, & Chris Re, Plato's Key (Stanford Hazy Research, 2026-11-25)",
     "Bo Dai, Na Li, & Dale Schuurmans, Spectral Ghost in Representation Learning (STACX Lab, Dec 2026)",
@@ -30,19 +31,19 @@
     {
       "modality": "image",
       "baseline_status": "PREREGISTERED_UNRUN",
-      "constant_carrier_w0": "Fixed procedural neutral nonsense glyph/blob w_0 (semantic/label Var == 0)",
-      "modulation_p": "Continuous illumination elevation/azimuth, contrast ramp, defocus blur, or scale contour",
-      "unseen_carrier_w_prime": "Disjoint procedural nonsense glyph w'",
-      "singularity_control_p_null": "Uniform zero-contrast grey or phase-scrambled white noise",
+      "constant_carrier_w0": "Physics-grounded minimal visual carriers (semantic/object Var == 0): (a) 2-pole luminance dipole (Platynereis 2-cell dyad equivalent), (b) low-frequency Gaussian cloud gradients, and (c) minimal 3-to-5-point constellations (Triad+ static 2D gradient / SE(2) angle-ratio carrier)",
+      "modulation_p": "Continuous Weber contrast sweep C = Delta_N / N above Rose shot-noise floor C_min(N) = k/sqrt(N), illumination azimuth/elevation, spatial blur scale, and constellation rotation/scale contour",
+      "unseen_carrier_w_prime": "Disjoint cloud bandwidth / unseen constellation point topology w' (zero semantic overlap)",
+      "singularity_control_p_null": "Sub-Rose shot-noise floor (C << C_min = k/sqrt(N), Poisson noise indistinguishable from uniform grey) or phase-scrambled white noise",
       "model_families_ge_3": ["DINOv2 (SSL ViT)", "OpenCLIP / SigLIP (contrastive)", "ConvNeXt (CNN)"]
     },
     {
       "modality": "video",
       "baseline_status": "PREREGISTERED_UNRUN",
-      "constant_carrier_w0": "Fixed neutral nonsense shape w_0 (zero semantic object/action change)",
-      "modulation_p": "Pure kinematic trajectory (velocity, acceleration, rhythmic oscillation curve)",
-      "unseen_carrier_w_prime": "Disjoint neutral nonsense shape w' under identical kinematics",
-      "singularity_control_p_null": "Static frozen frame (dx/dt == 0) or temporally shuffled null",
+      "constant_carrier_w0": "Fixed minimal cloud / 3-to-5-point constellation w_0 (zero semantic object/action identity)",
+      "modulation_p": "Pure kinematic trajectory (velocity, acceleration, helical/oscillatory scan contour above temporal Rose floor)",
+      "unseen_carrier_w_prime": "Disjoint minimal cloud / constellation topology w' under identical kinematic contour",
+      "singularity_control_p_null": "Static frozen frame (dx/dt == 0), sub-Rose contrast noise floor, or temporally shuffled null",
       "model_families_ge_3": ["V-JEPA", "VideoMAE", "Qwen-VL video encoder"]
     },
     {
